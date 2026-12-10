@@ -1,0 +1,13 @@
+---
+title: "Confiance envers les médias et vote municipal à Québec"
+author: "Camille Tremblay"
+bibliography: ../references.bib
+---
+
+# Introduction
+
+La confiance envers les médias locaux recule depuis dix ans [@newman2024]. Peu d'études portent sur le palier municipal [@couture2021; @gingras2019].
+
+# Méthodologie
+
+Nous utilisons un sondage en ligne (n = 412) et huit entrevues semi-dirigées.

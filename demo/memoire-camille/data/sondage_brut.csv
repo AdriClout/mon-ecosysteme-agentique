@@ -1,0 +1,4 @@
+id,courriel,age,confiance_medias,vote_2025
+1,a.b@example.com,34,3,oui
+2,c.d@example.com,51,NA,non
+3,e.f@example.com,27,4,oui
