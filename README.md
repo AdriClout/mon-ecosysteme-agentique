@@ -197,6 +197,18 @@ Onze essais ont été faits le 10 décembre 2026, sur quatre situations : un mé
 - Les agents ont repéré d'eux-mêmes la citation absente de la bibliographie et le chiffre tapé à la main, et les ont signalés sans rien corriger, comme le fichier le demande.
 - Les essais ont aussi révélé des défauts que la relecture n'avait pas vus : un premier enregistrement Git signé du nom d'une autre personne sur un ordinateur partagé, un garde-fou qu'on aurait testé sur un vrai fichier confidentiel, une durée annoncée deux fois trop courte. Tous ont été corrigés.
 
+## Un fichier fait pour durer
+
+Le fichier peut être donné à une IA aujourd'hui, dans deux semaines ou dans un an. Il est écrit pour ça :
+
+- **Il sépare ce qui dure de ce qui change.** Ce qui dure : la responsabilité de la personne, les valeurs, le cycle de la recherche, les cinq pièces, les règles. Ce qui change : les règles des établissements et des revues, les adresses, les services, les outils, les modèles d'IA.
+- **Pour ce qui change, il renvoie aux sources au lieu de les recopier.** L'IA doit ouvrir la page d'origine avant de citer une règle, et la source en ligne l'emporte sur le fichier.
+- **Il porte sa date.** L'IA la compare à la date du jour, le dit à la personne, et vérifie s'il existe ici une version plus récente. Elle ne change pas de version sans que la personne le décide.
+- **Il ne dépend d'aucun outil.** Tout ce qu'il installe est en texte brut, lisible par un humain et par n'importe quel agent, d'aujourd'hui ou de demain.
+- **Ce qu'il installe se revérifie.** Les règles sur l'IA notées dans le projet sont datées, et l'IA propose de les revérifier après six mois ou quand l'outil change.
+
+La limite : une IA sans accès au Web ne peut rien vérifier. Elle doit alors le dire, donner la date du fichier, et demander à la personne de vérifier les règles auprès de sa direction et de son programme.
+
 ## Limites
 
 - Tous les essais ont été faits avec des modèles Claude. Le fichier n'a pas été éprouvé avec Codex, Cursor, Gemini ou l'assistant de Positron.

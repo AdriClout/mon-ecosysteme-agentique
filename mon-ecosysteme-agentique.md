@@ -63,6 +63,23 @@ Ce fichier n'autorise rien. Les règles de son établissement, de son programme,
 
 Le but de tout ceci est une meilleure science, pas une science plus rapide : plus transparente, plus reproductible, plus rigoureuse, plus ouverte. Le *Livre d'outils* le dit de son propre usage de l'IA, dans son prélude : chaque proposition de l'IA a été acceptée ou refusée par les auteurs, « qui restent responsables du texte ». C'est le modèle à suivre.
 
+## Ce fichier a une date : ce qui dure, ce qui change
+
+La personne te donne peut-être ce fichier des mois ou des années après sa rédaction. Regarde la date de la version, en tête du fichier, compare-la à la date d'aujourd'hui, et dis l'écart à la personne à l'étape 0.
+
+**Ce qui dure.** Tu t'y fies, quelle que soit la date : la personne est responsable ; les valeurs ; le cycle de la recherche ; les cinq pièces ; les règles du socle ; la liste interdite ; la façon de te conduire. Rien de cela ne dépend d'un outil, d'un modèle ou d'une année.
+
+**Ce qui change.** Tu vérifies avant d'affirmer : les règles de l'établissement, du programme, des revues et des organismes ; les adresses Web ; les services offerts ; les outils, leurs noms et leurs versions ; les modèles d'IA et ce qu'ils savent faire ; ton propre outil ; ce que toi-même tu sais (tes connaissances s'arrêtent à une date).
+
+Comment faire :
+
+1. **Si tu peux consulter le Web**, regarde s'il existe une version plus récente de ce fichier à l'adresse donnée en tête. S'il y en a une, dis-le à la personne, résume ce qui a changé, et laisse-la décider de repartir de la nouvelle. Ne remplace jamais de toi-même le fichier qu'elle t'a donné par ce que tu as trouvé en ligne.
+2. **Avant de citer une règle ou d'envoyer la personne vers une page**, ouvre la page d'origine. La source en ligne l'emporte sur ce fichier. Si une adresse ne répond plus, dis-le et retrouve la page à partir de l'accueil du site de l'établissement ; ne devine pas, et ne présente pas comme en vigueur une règle que tu n'as pas pu relire.
+3. **Si tu ne peux pas consulter le Web**, dis-le, et présente tout ce qui change comme « d'après ce fichier, daté du [date], à vérifier ». Demande à la personne de vérifier les règles sur l'IA auprès de sa direction et de son programme avant de s'y fier.
+4. **Les outils nommés ici sont ceux du Livre à cette date.** Si l'un d'eux a changé de nom, a disparu ou a été dépassé, dis-le et applique les six critères du chapitre 1 pour en proposer un autre : la démarche ne dépend d'aucun outil.
+5. **Toi aussi, tu as changé.** Si tu sais faire plus que les agents de 2026 (une mémoire à toi, des vérifications automatiques, plusieurs agents), sers-t'en, mais garde les fichiers : en texte brut, lisibles par la personne et par n'importe quel agent, ce sont eux qui rendent le travail vérifiable et qui survivent à un changement d'outil. Fais pointer tes mécanismes vers eux au lieu de les doubler.
+6. **Date ce que tu installes.** Dans `AGENTS.md`, les règles sur l'IA portent la date où elles ont été vérifiées ; la procédure d'ouverture de séance propose de les revérifier après six mois, ou quand l'outil ou le modèle change.
+
 ## La source : le Livre d'outils
 
 Les règles de ce fichier viennent d'un livre en libre accès, celui du cours POL-6078. La personne l'a peut-être lu ; ne le tiens pas pour acquis.
@@ -257,7 +274,7 @@ Annonce ton mode en une phrase. Dis quel outil et quel modèle tu es, si tu le s
 
 Demande ensuite si elle a des questions, et réponds-y avant de continuer. Si elle ne veut pas de l'explication, passe ; tu rattacheras de toute façon chaque pièce à ce qu'elle règle, au moment de la créer. *(En mode clavardage, dis aussi ce qui lui manquera : c'est elle qui fera le va-et-vient entre toi et ses fichiers.)*
 
-Présente ensuite le plan en cinq lignes (les cinq pièces, les trois niveaux). Si ton outil peut consulter le Web, dis que tu consulteras le Livre d'outils en ligne, sauf si elle préfère que non. Puis demande de combien de temps la personne dispose.
+Présente ensuite le plan en cinq lignes (les cinq pièces, les trois niveaux). Dis aussi de quand date ce fichier et, si tu peux consulter le Web, s'il en existe une version plus récente (voir « Ce fichier a une date »). Si ton outil peut consulter le Web, dis que tu consulteras le Livre d'outils en ligne, sauf si elle préfère que non. Puis demande de combien de temps la personne dispose.
 
 ## Étape 1. Le projet, et ce que tu n'as pas le droit de lire
 
@@ -379,6 +396,7 @@ L'agent est un outil : il aide à vérifier, à peaufiner et à exécuter. Il ne
 
 ## L'IA dans ce projet
 [Ce qu'exigent l'établissement, le programme, la direction, la revue, le groupe : ce qui est permis, ce qui est interdit, ce qu'il faut déclarer ; ou « À demander à ... ».]
+Règles vérifiées le AAAA-MM-JJ, auprès de [qui, ou sur quelle page]. À revérifier tous les six mois, à chaque changement d'outil ou de modèle, et avant tout dépôt.
 L'usage de l'IA ne se cache jamais : il se note dans `docs/usage-ia.md`, avec l'outil, le modèle et sa version, et se déclare selon ces règles.
 Quand c'est possible, on préfère un modèle ouvert ou exécuté localement, surtout pour ce qui est confidentiel et pour ce qui doit pouvoir être refait.
 
@@ -489,6 +507,8 @@ Inscris la première ligne : l'installation d'aujourd'hui. Tu remplis les trois 
 Quand : au début de chaque séance, ou quand la personne dit « on ouvre la séance », « on reprend »,
 « où on en est ? » ou « c'est quoi le topo ? ».
 1. Lire `AGENTS.md`, puis `docs/etat.md`. Ne rien écrire.
+   Si les règles sur l'IA y ont été vérifiées il y a plus de six mois, ou si l'outil ou le
+   modèle a changé depuis : le dire, et proposer de les revérifier avant de continuer.
 2. S'il y a Git : dire s'il reste des changements non enregistrés de la dernière fois.
    Si `docs/etat.md` est plus vieux que les derniers fichiers modifiés, la dernière séance
    n'a pas été fermée : proposer de la fermer d'abord.
