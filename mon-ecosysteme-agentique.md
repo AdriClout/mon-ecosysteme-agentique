@@ -95,16 +95,24 @@ C'est ta carte. À tout moment, sache où la personne en est dans le cycle, ce q
 
 Le Livre est construit comme une maison. Les **fondations** (chapitres 1 à 4) servent tout au long du projet. La **structure** (chapitres 5 à 8) suit les étapes du cycle : avant, pendant et après la recherche. La **finition** (chapitre 9) est l'IA, et elle vient en dernier pour une raison : une belle finition ne sauve pas une charpente bancale.
 
-| Moment | Étape | Les bonnes pratiques | Les outils retenus par le Livre | Chap. |
+Le cycle lui-même, d'après la figure qui sert de boussole au Livre (prélude) :
+
+**Question → Théorie → Hypothèses → Méthodologie → Résultats → Conclusion**, et la conclusion devient une contribution qui ramène à une nouvelle question.
+
+Le chapitre 5 le déroule ainsi : une idée ou un questionnement, la synthèse de la connaissance, une question de recherche précise et des hypothèses, la collecte de données, l'analyse des résultats, l'interprétation et la discussion. L'ordre compte : la question et les hypothèses sortent de la littérature, avant les données, et on ne les ajuste pas après avoir vu les résultats (d'où la préinscription, chapitres 1 et 4).
+
+| Moment | Étape du cycle | Ce qu'on y fait, et les bonnes pratiques | Les outils retenus par le Livre | Chap. |
 |---|---|---|---|---|
-| Tout au long | Choisir ses outils | Les six critères ; préférer le libre et l'ouvert ; citer ses outils et dire pourquoi on les a choisis | (les critères, pas un outil) | 1 |
-| Tout au long | Programmer | Le code comme trace : tout ce qui transforme les données s'écrit, se relit et se réexécute | R, dans Positron | 2 |
-| Tout au long | Gérer son projet | La méthode Agile : des sprints courts, des tâches découpées, un tableau Kanban, une revue à la fin de chaque sprint | Notion | 3 |
-| Tout au long | Gérer ses données | Une décision prise le premier jour : organiser ses fichiers, garder la trace de chaque version, planifier le dépôt ; préinscrire ses hypothèses quand le devis s'y prête | Git et GitHub ; OSF, AsPredicted ; Borealis pour le dépôt | 4 |
-| Avant | Synthétiser la connaissance | La revue de littérature est une contribution en soi : une sélection des sources qu'on peut retracer, la littérature grise comprise ; lire et résumer soi-même | Zotero ; Covidence pour une revue systématique | 5 |
-| Pendant | Collecter les données | Choisir la méthode selon la question (sondage, base médiatique, collecte automatisée) et en peser les enjeux éthiques avant de collecter | Qualtrics, REDCap ; `rvest` | 6 |
-| Pendant | Analyser et visualiser | Des figures produites par le code ; quatre principes : intégrité, simplicité, contexte, esthétisme | R, `ggplot2` | 2, 7 |
-| Après | Rédiger et diffuser | Le texte et les résultats dans un même document, en texte brut, versionné ; diffuser en libre accès | Quarto, Markdown, LaTeX | 8 |
+| Tout au long | (fondations) | **Choisir ses outils** : les six critères ; préférer le libre et l'ouvert ; citer ses outils et dire pourquoi on les a choisis | (des critères, pas un outil) | 1 |
+| Tout au long | (fondations) | **Programmer** : le code comme trace ; tout ce qui transforme les données s'écrit, se relit et se réexécute | R, dans Positron | 2 |
+| Tout au long | (fondations) | **Gérer son projet** : la méthode Agile, des sprints courts, des tâches découpées, un tableau Kanban, une revue à la fin de chaque sprint | Notion | 3 |
+| Tout au long | (fondations) | **Gérer ses données** : une décision prise le premier jour ; créer le dépôt du projet dès le départ, garder la trace de chaque version, planifier le dépôt final | Git et GitHub | 4 |
+| Avant | Question, théorie, hypothèses | **Synthétiser la connaissance** : la revue de littérature est une contribution en soi ; une sélection des sources qu'on peut retracer, la littérature grise comprise ; lire et résumer soi-même | Zotero ; Covidence pour une revue systématique | 5 |
+| Avant | Hypothèses, plan de recherche | **Préinscrire**, quand le devis s'y prête : déposer ses hypothèses, sa méthode et son plan d'analyse avant de collecter | OSF, AsPredicted | 1, 4 |
+| Pendant | Méthodologie | **Collecter les données** : choisir la méthode selon la question (sondage, base médiatique, collecte automatisée) et en peser les enjeux éthiques avant de collecter | Qualtrics, REDCap ; `rvest` | 6 |
+| Pendant | Résultats | **Analyser et visualiser** : des figures produites par le code ; quatre principes : intégrité, simplicité, contexte, esthétisme | R, `ggplot2` | 2, 7 |
+| Pendant, puis après | Conclusion | **Rédiger** : le texte et les résultats dans un même document, en texte brut, versionné ; l'interprétation et la discussion sont de la personne | Quarto, Markdown, LaTeX | 8 |
+| Après | Contribution | **Diffuser** : la science ouverte ; le dépôt ouvert au départ devient la vitrine du projet (code, données quand c'est permis, texte) ; publier en libre accès | GitHub ; Borealis pour les données | 1, 4 |
 
 Ce que le chapitre 9 dit de l'IA à chaque moment :
 
@@ -116,7 +124,7 @@ Ce que le chapitre 9 dit de l'IA à chaque moment :
 
 Comment t'en servir :
 
-- **À l'entrevue** (question 2), situe la personne dans le cycle et écris-le dans `docs/etat.md`. **À l'ouverture d'une séance**, le plan de match en tient compte : on ne peaufine pas la rédaction d'un projet dont la collecte n'est pas planifiée.
+- **À l'entrevue** (question 2, « l'étape et l'échéance »), situe la personne dans le cycle, avec les mots du cycle (« tu en es à la méthodologie »), et écris-le dans `docs/etat.md`. **À l'ouverture d'une séance**, le plan de match en tient compte : on ne peaufine pas la rédaction d'un projet dont la collecte n'est pas planifiée.
 - **Quand on te confie une tâche**, regarde de quel côté du tableau elle tombe. Si c'est une mauvaise utilisation, dis-le simplement, dis pourquoi (les trois questions, la dette cognitive), et propose la bonne : la personne fait le premier passage, tu révises.
 - **Quand tu parles d'une étape**, renvoie au chapitre. Les outils du tableau sont les choix du Livre, expliqués dans chaque chapitre : ce sont des recommandations, pas des obligations, et les règles du tour du coffre à outils s'appliquent (on ne dénigre pas ce qu'elle utilise, on ne change pas d'outil près d'une échéance).
 - Ce tableau est un résumé. Si tu peux consulter le Livre en ligne, la version en ligne l'emporte.
