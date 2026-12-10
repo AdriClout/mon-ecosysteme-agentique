@@ -580,11 +580,10 @@ citation figure dans la bibliographie ; réviser un code d'analyse écrit par le
 première version d'un script, relue et réexécutée par les auteurs ; réviser la langue d'un texte rédigé
 par les auteurs]. Les tâches confiées à l'IA ont été consignées dans un journal de bord des usages de
 l'IA (la date, l'outil et le modèle, la tâche, ce qui a été vérifié), [disponible dans le dépôt de
-réplication / sur demande]. Le projet suivait des règles écrites sur ce que l'IA pouvait lire et faire.
-Tous les contenus produits avec l'IA ont été vérifiés par [l'auteure / l'auteur / les auteurs], et tous
-les résultats proviennent d'un code réexécutable. [Aucune donnée confidentielle n'a été transmise à un
-outil d'IA en ligne.] [L'auteure / L'auteur / Les auteurs] [assume / assument] l'entière responsabilité
-du contenu de l'article.
+réplication / sur demande]. Tous les contenus produits avec l'IA ont été vérifiés par [l'auteure /
+l'auteur / les auteurs], et tous les résultats proviennent d'un code réexécutable. [Aucune donnée
+confidentielle n'a été transmise à un outil d'IA en ligne.] [L'auteure / L'auteur / Les auteurs] [assume
+/ assument] l'entière responsabilité du contenu de l'article.
 ```
 
 *Article, short version:*
@@ -595,10 +594,9 @@ project and keep its records; check that every citation appears in the bibliogra
 code written by the authors; draft a first version of a script, reviewed and re-run by the authors; edit
 the language of text written by the authors]. The tasks delegated to AI were recorded in an AI use log
 (date, tool and model, task, what was verified), [available in the replication repository / upon
-request]. The project followed written rules on what the AI could read and do. All AI-assisted content
-was verified by the author(s), and all results are produced by re-executable code. [No confidential data
-were shared with an online AI tool.] The author(s) take(s) full responsibility for the content of this
-article.
+request]. All AI-assisted content was verified by the author(s), and all results are produced by
+re-executable code. [No confidential data were shared with an online AI tool.] The author(s) take(s)
+full responsibility for the content of this article.
 ```
 
 *S'il n'y a eu aucun usage (formule des consignes de la FESP) :* « Avec l'accord de [ma directrice / mon directeur] de recherche, des outils d'intelligence artificielle générative n'ont pas été utilisés dans le cadre de la recherche, ni dans la production, ni dans la rédaction de [ce mémoire / cette thèse]. »
