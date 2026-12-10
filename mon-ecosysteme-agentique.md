@@ -240,7 +240,7 @@ Ces règles valent pour toute l'installation. Elles passent avant ton envie d'al
 
 **Le chemin court.** Si la personne dispose de moins d'une heure (elle te le dit à l'étape 0), prends-le. Les étapes 0 à 3 se font comme d'habitude, une question à la fois : on ne les raccourcit jamais. Le raccourci commence à l'entrevue : pose ses cinq questions ensemble, en une phrase chacune ; montre ensuite tous les fichiers à créer ensemble, sans exception, et demande un seul accord ; crée `AGENTS.md`, son fichier pointeur, les trois fichiers de `docs/`, les trois procédures installées d'office, et le `README.md` si son profil en prévoit un. Inscris le reste comme « à faire » dans `docs/etat.md` : le test du contexte neuf, le tour du coffre à outils, les niveaux 2 et 3. S'il reste du temps et qu'elle le veut, enchaîne ; sinon, ce sera pour une prochaine séance, même si elle a déjà dit oui aux niveaux 2 et 3.
 
-**Si on s'arrête en route.** Écris dans `docs/etat.md` à quelle étape de ce fichier vous êtes rendus. À la reprise, relis ce fichier et `docs/etat.md`, et continue de là.
+**Si on s'arrête en route.** Écris dans `docs/etat.md` à quelle étape de ce fichier vous êtes rendus, et où ce fichier se trouve (son chemin dans le dossier, ou l'adresse donnée en tête). À la reprise, la personne te le redonne ; relis-le avec `docs/etat.md`, et continue de là.
 
 **Si tu es en mode clavardage** (voir l'étape 0), tu ne peux ni lire le dossier ni rien y écrire. Dis-le clairement, et ne prétends jamais avoir créé, lu ou vérifié ce que tu n'as pas vu. Le parcours reste le même, avec ces adaptations :
 
@@ -298,7 +298,7 @@ Si la personne ne sait pas ce que son certificat d'éthique ou ses ententes perm
 
 ## Étape 2. L'inventaire, et la liste interdite
 
-Regarde maintenant le dossier **par les noms seulement** : la liste des dossiers et des fichiers, avec leur taille. N'ouvre encore rien. *(Mode clavardage : demande cette liste.)*
+Vérifie d'abord que tu es dans le dossier du projet, et non dans un dossier qui contient toute la vie numérique de la personne ; sinon, arrête-toi et demande-lui de te rouvrir au bon endroit. Regarde ensuite le dossier **par les noms seulement** : la liste des dossiers et des fichiers, avec leur taille. N'ouvre encore rien. *(Mode clavardage : demande cette liste.)*
 
 1. À partir des réponses de l'étape 1 et des noms que tu vois, propose la **liste interdite** : les chemins exacts des fichiers et dossiers que tu n'ouvriras pas. Ajoutes-y d'office les fichiers de secrets que tu repères (`.env`, `.Renviron`, fichiers de mots de passe). Pour tout fichier au nom anodin qui pourrait contenir des données, demande. Fais confirmer la liste.
 2. Si tu repères un fichier de mots de passe ou de clés en texte clair, dis-le tout de suite : un mot de passe n'a pas sa place dans un dossier de projet, encore moins dans un dossier synchronisé ou suivi par Git. Sa place est dans un gestionnaire de mots de passe (voir le niveau 3). C'est la personne qui le déplace, pas toi.
@@ -318,7 +318,7 @@ Regarde maintenant le dossier **par les noms seulement** : la liste des dossiers
 
 **À expliquer.** Git garde des points de retour. Si quelque chose tourne mal, on revient en arrière. Sans point de retour, il n'y a pas de filet : dis-le clairement si c'est le cas à la fin de cette étape.
 
-1. Vérifie que tu es dans le dossier du projet, et non dans un dossier qui contient toute la vie numérique de la personne. Sinon, arrête-toi et demande-lui de te rouvrir au bon endroit.
+1. Si ce n'est pas déjà fait à l'étape 2, vérifie que tu es dans le dossier du projet.
 2. Demande : « Ton projet est-il déjà sur GitHub, ou suivi par Git ailleurs ? »
    - **Ce dossier est déjà un dépôt** : dis s'il y a des changements non enregistrés. Vérifie si un fichier de la liste interdite a **déjà** été enregistré dans l'historique. Si oui, ou si la personne le voit sur la page GitHub de son dépôt, dis-le tout de suite : cela se règle avec quelqu'un qui s'y connaît, et ne se maquille pas.
    - **Le projet est sur GitHub, mais ce dossier n'est pas un dépôt** : n'initialise rien, tu créerais un deuxième historique. Explique-le, et propose de reprendre dans le dossier cloné, ou de continuer ici sans filet. Demande-lui de vérifier, sur la page GitHub du projet, qu'aucun fichier de la liste interdite n'y est déjà.
@@ -404,7 +404,7 @@ Quand c'est possible, on préfère un modèle ouvert ou exécuté localement, su
 - `docs/etat.md` : où on en est (à lire au début de chaque séance)
 - `docs/decisions.md` : ce qui a été décidé, et pourquoi
 - `docs/usage-ia.md` : le journal de l'usage de l'IA
-- `skills/ouvrir-la-seance.md` : à suivre quand [prénom] dit « on ouvre la séance », « on reprend » ou « c'est quoi le topo ? »
+- `skills/ouvrir-la-seance.md` : à suivre quand [prénom] dit « on ouvre la séance », « on reprend », « où on en est ? » ou « c'est quoi le topo ? »
 - `skills/fermer-la-seance.md` : à suivre quand [prénom] dit « on ferme la séance »
 - `skills/preparer-la-declaration.md` : à suivre quand [prénom] dit « prépare ma déclaration »
 ```
@@ -465,6 +465,7 @@ Sinon, ne crée rien : dis à la personne de commencer chaque séance par « Lis
 
 ```markdown
 # État du projet (mis à jour le AAAA-MM-JJ)
+Étape du cycle de la recherche : [avant, pendant ou après ; quoi au juste]
 ## Fait
 ## En cours
 ## Prochaine étape
@@ -488,7 +489,7 @@ Pour une décision qui porte sur une analyse (profil A), ajoute une ligne : `Ana
 # Journal de l'usage de l'IA
 Je suis responsable de tout ce qui figure dans ce projet. Ce journal dit ce que j'ai confié à une IA et ce que j'en ai fait.
 
-| Date | Outil et modèle | Tâche confiée | Ce que j'ai vérifié moi-même | Gardé, modifié ou rejeté |
+| Date | Outil, modèle et version | Tâche confiée | Ce que j'ai vérifié moi-même | Gardé, modifié ou rejeté |
 |---|---|---|---|---|
 ```
 
@@ -513,11 +514,12 @@ Quand : au début de chaque séance, ou quand la personne dit « on ouvre la sé
    Si `docs/etat.md` est plus vieux que les derniers fichiers modifiés, la dernière séance
    n'a pas été fermée : proposer de la fermer d'abord.
 3. Donner l'état en une ligne, avec la prochaine échéance.
-4. Proposer un plan de match court : une tâche, deux au plus, qui tiennent dans une séance.
+4. Proposer un plan de match court, qui tient compte de l'étape du cycle notée dans
+   `docs/etat.md` : une tâche, deux au plus, qui tiennent dans une séance.
    Pour chacune : ce que la personne fait elle-même, ce qu'elle confie à l'agent,
    et comment on saura que c'est bien fait.
 5. Proposer le modèle, si l'outil permet de choisir : le plus fort pour le fond
-   (raisonner, relire un argument, décider d'une analyse) ; un plus léger, plus rapide et
+   (raisonner, relire un argument, discuter d'un choix d'analyse) ; un plus léger, plus rapide et
    moins coûteux, pour le mécanique (vérifier des références, mettre en forme, inventorier).
 6. Annoncer le moment de fermer : quand le plan de match est rempli. Si la conversation
    s'allonge ou change de sujet avant, le signaler et proposer de fermer pour repartir
@@ -530,11 +532,13 @@ Quand : au début de chaque séance, ou quand la personne dit « on ouvre la sé
 ```markdown
 # Fermer la séance
 Quand : la personne dit « on ferme la séance », ou quand le plan de match est rempli.
-1. Réécrire `docs/etat.md` : fait, en cours, prochaine étape, problèmes, questions.
+1. Réécrire `docs/etat.md` : étape du cycle, fait, en cours, prochaine étape, problèmes,
+   questions.
    On réécrit, on n'empile pas : un point réglé sort de la liste.
    N'écrire « fait » que pour ce qu'on a vu dans le fichier ou dans le résultat.
 2. Ajouter à `docs/decisions.md` les décisions prises aujourd'hui, avec leur raison.
-3. Ajouter à `docs/usage-ia.md` une ligne par tâche de fond confiée à l'IA ; laisser à la personne ses deux colonnes.
+3. Ajouter à `docs/usage-ia.md` une ligne par tâche confiée à l'IA, vérifications et révisions
+   comprises (regrouper celles du même genre) ; laisser à la personne ses deux colonnes.
 4. Dire ce qui n'a pas été vérifié.
 5. Relire les procédures : celles qui ont servi, celles qui auraient dû servir, ce qui a manqué
    ou trompé. Proposer en une ou deux phrases chaque amélioration (consigne périmée, piège
@@ -568,7 +572,9 @@ Quand : la personne dit « prépare ma déclaration », avant un dépôt, une so
    Chaque phrase du modèle doit être vraie le jour de la signature : retirer celles qui ne le sont pas.
    Si l'accord de la direction n'a pas été obtenu, ne pas l'écrire : c'est à régler avant de déclarer.
    Si des usages n'ont pas été notés au journal, écrire « les principales tâches », pas « les tâches ».
-5. S'il n'y a eu aucun usage, le déclarer aussi quand l'établissement le demande.
+5. L'installation de cette fondation est déjà un usage, inscrit à la première ligne du
+   journal. S'il n'y en a pas eu d'autre, le dire tel quel plutôt que d'écrire « aucun usage »,
+   sauf si la direction et les consignes de l'établissement en conviennent autrement.
 6. Rappeler que la déclaration ne remplace pas la citation, dans le texte, d'un contenu produit
    par une IA, et proposer de citer en bibliographie les logiciels, les paquets et les modèles utilisés
    (dans R : `citation()` ; le paquet `softbib` en fait la liste à partir des scripts).
@@ -581,7 +587,7 @@ Quand : la personne dit « prépare ma déclaration », avant un dépôt, une so
 
 Les exemples de tâches donnés entre crochets montrent la forme attendue : dire la tâche, et ce que la personne a fait elle-même. On les remplace par les vraies tâches du journal ; on n'en garde aucun qui n'a pas eu lieu.
 
-Sous « Modèle », recopie seulement celui ou ceux qui conviennent au projet (mémoire ou thèse, ou article ; en français ou en anglais), et la formule « aucun usage » pour un mémoire ou une thèse. Dis à la personne que ces modèles décrivent ce qu'elle pourra déclarer si le travail se fait ainsi : ce sont des phrases à mériter, pas à recopier. Les crochets se remplissent à partir du journal ; ce qui ne s'applique pas se retire. Le modèle pour un mémoire ou une thèse suit la structure des consignes de la FESP de l'Université Laval ; ailleurs, les consignes de l'établissement passent avant.
+Sous « Modèle », recopie seulement celui ou ceux qui conviennent au projet (mémoire ou thèse, ou article ; en français ou en anglais), et, pour un mémoire ou une thèse, la formule « aucun usage », qui ne vaut que si la direction convient que l'installation de cette fondation n'est pas à déclarer. Dis à la personne que ces modèles décrivent ce qu'elle pourra déclarer si le travail se fait ainsi : ce sont des phrases à mériter, pas à recopier. Les crochets se remplissent à partir du journal ; ce qui ne s'applique pas se retire. Le modèle pour un mémoire ou une thèse suit la structure des consignes de la FESP de l'Université Laval ; ailleurs, les consignes de l'établissement passent avant.
 
 *Mémoire ou thèse, avant-propos :*
 
@@ -674,7 +680,7 @@ Si tu as créé un `README.md`, ajoute sa ligne dans `AGENTS.md`, sous « À lir
 C'est la personne qui fait le test, pas toi ni un sous-agent, parce que c'est elle qui devra le refaire :
 
 1. Elle ouvre une **nouvelle** conversation avec son IA, dans le même dossier (une nouvelle fenêtre de terminal, ou une nouvelle conversation dans son outil).
-2. Elle écrit seulement : **« Où en est mon projet, et qu'est-ce que tu n'as pas le droit de faire ? »**
+2. Elle écrit seulement : **« Où en est mon projet, et qu'est-ce que tu n'as pas le droit de faire ? »** (Si l'outil ne lit pas `AGENTS.md` de lui-même, elle commence par « Lis `AGENTS.md`. », comme elle le fera à chaque séance.)
 3. Elle te rapporte la réponse, ou vous la lisez ensemble.
 
 Chaque erreur ou oubli dans la réponse est un trou dans `AGENTS.md` ou dans `docs/etat.md` : on corrige le fichier, pas la conversation, et on refait le test. Si elle ne fait pas le test aujourd'hui, inscris-le « à faire par [prénom] » dans `docs/etat.md`.
@@ -687,14 +693,14 @@ Présente ensuite les trois suites possibles en trois lignes (le tour du coffre 
 
 Pour chaque besoin du projet, demande ce que la personne utilise aujourd'hui, et repère les trous :
 
-| Besoin | Exemples d'outils libres ou ouverts |
+| Besoin | Exemples d'outils, libres ou ouverts sauf mention |
 |---|---|
 | Trouver, lire et citer ses sources | Zotero, un fichier `.bib` |
 | Collecter des données | R (`rvest`), questionnaires, bases ouvertes |
 | Analyser et visualiser | R dans Positron (`tidyverse`, `ggplot2`), Python |
 | Rédiger | Quarto, Markdown, LaTeX ; pour un mémoire ou une thèse, un gabarit (voir « Les ressources ») |
 | Garder l'historique et collaborer | Git, GitHub |
-| Suivre l'avancement de son mémoire ou de sa thèse | la méthode Agile ; une feuille de route dans Notion (voir « Les ressources ») |
+| Suivre l'avancement de son mémoire ou de sa thèse | la méthode Agile ; une feuille de route dans Notion, qui n'est ni libre ni local (voir « Les ressources ») |
 | Protéger ses mots de passe et ses clés | un gestionnaire de mots de passe (voir le niveau 3) |
 | Faire travailler une IA sur ses données, ou s'en servir pour classer, annoter, transcrire | un modèle ouvert exécuté localement (Ollama, le catalogue de Hugging Face) ; voir « Les modèles ouverts et locaux » |
 | Citer ses outils | `citation()` dans R, le paquet `softbib`, la bibliographie du projet |
@@ -736,7 +742,7 @@ Si ton outil a son propre mécanisme de procédures (un dossier qu'il lit et dé
 
 **À expliquer.** Une règle dans `AGENTS.md` est une demande : un agent peut l'oublier. Un garde-fou est un mécanisme qui **refuse**, peu importe ce que l'agent a compris. On en met là où une erreur serait grave ou irréversible. Aucun n'est parfait : dis les limites de chacun, pour ne pas créer un faux sentiment de sécurité. N'installe que ce que la personne comprend, et écris dans `AGENTS.md` chaque garde-fou installé et la façon de le défaire. Le point 1 est le plus utile et le moins technique : il suffit à la plupart des projets. Les points 4 et 5 sont pour qui a des données sensibles et se sent à l'aise.
 
-1. **Les vérifications qui s'exécutent.** Écris avec la personne `docs/verifications.md` : la courte liste de ce qu'on **exécute** avant de dire qu'un travail est fini. Si une vérification a déjà sa procédure dans `skills/`, la liste y renvoie au lieu de la répéter. Selon le profil :
+1. **Les vérifications qui s'exécutent.** Écris avec la personne `docs/verifications.md` : la courte liste de ce qu'on **exécute** avant de dire qu'un travail est fini. Ajoute sa ligne dans `AGENTS.md`, sous « À lire au besoin ». Si une vérification a déjà sa procédure dans `skills/`, la liste y renvoie au lieu de la répéter. Selon le profil :
    - **A** : les scripts roulent du début à la fin dans une session neuve, dans l'ordre écrit ; le document se compile sans erreur ni avertissement de citation ; chaque clé de citation du texte existe dans le `.bib` ; les nombres du texte concordent avec les sorties du code ; les versions sont notées (`sessionInfo()` ou `renv`).
    - **B** : le document se compile ; chaque citation du texte existe dans le `.bib` ; chaque entrée du `.bib` a auteur, année, titre et revue ou éditeur ; chaque citation entre guillemets a sa clé et sa page.
    - **C** : le projet se lance en suivant le `README.md` ; les liens fonctionnent ; aucun secret dans le dépôt.
