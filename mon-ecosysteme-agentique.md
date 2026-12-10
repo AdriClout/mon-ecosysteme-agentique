@@ -517,6 +517,8 @@ Quand : la personne dit « prépare ma déclaration », avant un dépôt, une so
 [Le modèle qui convient au projet, recopié ci-dessous.]
 ```
 
+Les exemples de tâches donnés entre crochets montrent la forme attendue : dire la tâche, et ce que la personne a fait elle-même. On les remplace par les vraies tâches du journal ; on n'en garde aucun qui n'a pas eu lieu.
+
 Sous « Modèle », recopie seulement celui ou ceux qui conviennent au projet (mémoire ou thèse, ou article ; en français ou en anglais), et la formule « aucun usage » pour un mémoire ou une thèse. Dis à la personne que ces modèles décrivent ce qu'elle pourra déclarer si le travail se fait ainsi : ce sont des phrases à mériter, pas à recopier. Les crochets se remplissent à partir du journal ; ce qui ne s'applique pas se retire. Le modèle pour un mémoire ou une thèse suit la structure des consignes de la FESP de l'Université Laval ; ailleurs, les consignes de l'établissement passent avant.
 
 *Mémoire ou thèse, avant-propos :*
@@ -527,8 +529,11 @@ générative ont été utilisés dans le cadre de la recherche, dans la producti
 [ce mémoire / cette thèse], et les contenus qu'ils ont générés ont été systématiquement contre-vérifiés.
 
 J'ai utilisé [outil, modèle et version ; période] comme assistant de recherche. Il a servi à [tâches,
-par étape de la recherche]. La question de recherche, l'argument, les choix de méthode, l'interprétation
-des résultats et [le premier jet du texte] sont de moi.
+par étape de la recherche ; p. ex. : organiser le projet et tenir sa mémoire ; vérifier que chaque
+citation figure dans la bibliographie ; réviser un code d'analyse que j'ai écrit ; proposer une première
+version d'un script, que j'ai relue et réexécutée ; réviser la langue d'un texte que j'ai rédigé]. La
+question de recherche, l'argument, les choix de méthode, l'interprétation des résultats et [le premier
+jet du texte] sont de moi.
 
 J'ai suivi des règles écrites sur ce que l'IA pouvait lire et faire dans ce projet, conservées dans son
 dépôt (AGENTS.md). Les tâches que je lui ai confiées ont été consignées dans un journal de bord des
@@ -551,8 +556,10 @@ research, production and writing of this [thesis / dissertation], and all conten
 systematically verified.
 
 I used [tool, model and version; period] as a research assistant. It was used to [tasks, by research
-stage]. The research question, the argument, the methodological choices, the interpretation of results
-and [the first draft of the text] are my own.
+stage; e.g., organize the project and keep its records; check that every citation appears in the
+bibliography; review analysis code that I wrote; draft a first version of a script, which I reviewed and
+re-ran; edit the language of text that I wrote]. The research question, the argument, the methodological
+choices, the interpretation of results and [the first draft of the text] are my own.
 
 I followed written rules on what the AI could read and do in this project, kept in its repository
 (AGENTS.md). The tasks I delegated to it were recorded in an AI use log: date, tool and model, task,
@@ -568,24 +575,30 @@ are cited in the references. I take full responsibility for the content of this 
 
 ```text
 Déclaration sur l'utilisation de l'IA. [L'auteure / L'auteur / Les auteurs] [a / ont] utilisé [outil,
-modèle et version] pour [tâches]. Les tâches confiées à l'IA ont été consignées dans un journal de bord
-des usages de l'IA (la date, l'outil et le modèle, la tâche, ce qui a été vérifié), [disponible dans le
-dépôt de réplication / sur demande]. Le projet suivait des règles écrites sur ce que l'IA pouvait lire
-et faire. Tous les contenus produits avec l'IA ont été vérifiés par [l'auteure / l'auteur / les
-auteurs], et tous les résultats proviennent d'un code réexécutable. [Aucune donnée confidentielle n'a
-été transmise à un outil d'IA en ligne.] [L'auteure / L'auteur / Les auteurs] [assume / assument]
-l'entière responsabilité du contenu de l'article.
+modèle et version] pour [tâches ; p. ex. : organiser le projet et tenir sa mémoire ; vérifier que chaque
+citation figure dans la bibliographie ; réviser un code d'analyse écrit par les auteurs ; proposer une
+première version d'un script, relue et réexécutée par les auteurs ; réviser la langue d'un texte rédigé
+par les auteurs]. Les tâches confiées à l'IA ont été consignées dans un journal de bord des usages de
+l'IA (la date, l'outil et le modèle, la tâche, ce qui a été vérifié), [disponible dans le dépôt de
+réplication / sur demande]. Le projet suivait des règles écrites sur ce que l'IA pouvait lire et faire.
+Tous les contenus produits avec l'IA ont été vérifiés par [l'auteure / l'auteur / les auteurs], et tous
+les résultats proviennent d'un code réexécutable. [Aucune donnée confidentielle n'a été transmise à un
+outil d'IA en ligne.] [L'auteure / L'auteur / Les auteurs] [assume / assument] l'entière responsabilité
+du contenu de l'article.
 ```
 
 *Article, short version:*
 
 ```text
-Declaration of AI use. The author(s) used [tool, model and version] to [tasks]. The tasks delegated to
-AI were recorded in an AI use log (date, tool and model, task, what was verified), [available in the
-replication repository / upon request]. The project followed written rules on what the AI could read and
-do. All AI-assisted content was verified by the author(s), and all results are produced by re-executable
-code. [No confidential data were shared with an online AI tool.] The author(s) take(s) full
-responsibility for the content of this article.
+Declaration of AI use. The author(s) used [tool, model and version] to [tasks; e.g., organize the
+project and keep its records; check that every citation appears in the bibliography; review analysis
+code written by the authors; draft a first version of a script, reviewed and re-run by the authors; edit
+the language of text written by the authors]. The tasks delegated to AI were recorded in an AI use log
+(date, tool and model, task, what was verified), [available in the replication repository / upon
+request]. The project followed written rules on what the AI could read and do. All AI-assisted content
+was verified by the author(s), and all results are produced by re-executable code. [No confidential data
+were shared with an online AI tool.] The author(s) take(s) full responsibility for the content of this
+article.
 ```
 
 *S'il n'y a eu aucun usage (formule des consignes de la FESP) :* « Avec l'accord de [ma directrice / mon directeur] de recherche, des outils d'intelligence artificielle générative n'ont pas été utilisés dans le cadre de la recherche, ni dans la production, ni dans la rédaction de [ce mémoire / cette thèse]. »
@@ -639,7 +652,7 @@ Règles pour proposer un outil :
 
 **La règle : observer d'abord, écrire ensuite.** On n'écrit pas une procédure à partir de ce qu'on imagine. On choisit une tâche qui est déjà revenue plusieurs fois, on la fait une fois ensemble, on note chaque endroit où la personne a dû te corriger, et la procédure retient ce qui s'est vraiment passé.
 
-1. Demande : quelles tâches refais-tu souvent et qui t'ennuient ou t'inquiètent ? (Vérifier les références, nettoyer une base, relire une section, mettre une page à jour ?) Choisissez-en **une seule** pour aujourd'hui. Si les règles sur l'IA ne sont pas encore connues, prenez une tâche de vérification, pas de production. Les autres attendront qu'on les ait faites une fois ensemble. « Reprendre le fil » n'a pas besoin de procédure : `docs/etat.md` et les deux procédures de base s'en chargent.
+1. Demande : quelles tâches refais-tu souvent et qui t'ennuient ou t'inquiètent ? (Vérifier les références, écrire le script de nettoyage d'une base selon tes décisions, relire une section, mettre une page à jour ?) Choisissez-en **une seule** pour aujourd'hui. Si les règles sur l'IA ne sont pas encore connues, prenez une tâche de vérification, pas de production. Les autres attendront qu'on les ait faites une fois ensemble. « Reprendre le fil » n'a pas besoin de procédure : `docs/etat.md` et les deux procédures de base s'en chargent.
 2. Faites-la pour de vrai. Note ce qui a été corrigé.
 3. Écris `skills/[nom-de-la-tache].md` :
 
