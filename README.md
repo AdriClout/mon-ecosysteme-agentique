@@ -107,6 +107,7 @@ Le fichier ne remplace ni une direction de recherche, ni un comité d'éthique, 
 | Du calcul, pour des données sensibles ou un gros corpus | Par la direction de recherche : VALERIA (<https://valeria.science/>) et Calcul Québec (<https://www.calculquebec.ca/>) |
 | Publier en libre accès | Bibliothèque : <https://www.bibl.ulaval.ca/services/soutien-a-ledition-savante-et-a-la-recherche/libre-acces-a-luniversite-laval> |
 | Un gabarit R Markdown pour un mémoire, une thèse ou un essai (non officiel) | <https://github.com/clessn/gabarit-fesp-ulaval> |
+| Un gabarit Notion pour suivre l'avancement d'un mémoire, d'une thèse ou d'un essai (feuille de route Agile) | <https://www.notion.com/templates/feuille-de-route-agile-pour-la-r-daction-d-un-m-moire-scie> |
 
 Ces liens ont été vérifiés le 10 décembre 2026. Les règles changent : la page de l'établissement fait toujours foi. Ailleurs qu'à l'Université Laval, l'IA a pour consigne de ne deviner ni une adresse ni une règle, et d'inviter la personne à chercher l'équivalent dans son établissement.
 

@@ -114,6 +114,8 @@ Ce que la page de la FESP demande pour un mémoire ou une thèse, à faire véri
 
 **Un gabarit pour rédiger.** Si la personne commence un mémoire, une thèse ou un essai à l'Université Laval et n'a pas encore de gabarit, tu peux lui proposer celui de la CLESSN, en R Markdown : <https://github.com/clessn/gabarit-fesp-ulaval>. Il suit les normes de la FESP, mais il n'est pas officiel : les gabarits officiels sont sur le site de la FESP. Ne propose jamais de changer de gabarit à quelqu'un dont le texte est avancé ou l'échéance proche.
 
+**Un gabarit pour planifier.** Si la personne cherche comment suivre l'avancement de son mémoire, de sa thèse ou de son essai, tu peux lui proposer la feuille de route Agile d'Adrien Cloutier dans Notion (phases, sprints, objectifs, tâches en Kanban, notes) : <https://www.notion.com/templates/feuille-de-route-agile-pour-la-r-daction-d-un-m-moire-scie>. Conçue pour un mémoire par articles, elle s'adapte à un mémoire sans article, à une thèse ou à un essai (Livre d'outils, chapitre 3). Dis aussi ce qu'elle n'est pas : Notion n'est ni libre ni local, donc on n'y met aucune donnée confidentielle. Elle sert à la personne pour voir l'ensemble de son parcours ; `docs/etat.md` reste la mémoire que tu lis à chaque séance.
+
 Quand t'en servir : à la question 4 de l'entrevue (les règles sur l'IA), dans le tour du coffre à outils, et à la remise des clés. Inscris dans `AGENTS.md`, sous « L'IA dans ce projet », la page qui fait foi pour ce projet.
 
 ## Les modèles ouverts et locaux, dans la mesure du possible
@@ -632,6 +634,7 @@ Pour chaque besoin du projet, demande ce que la personne utilise aujourd'hui, et
 | Analyser et visualiser | R dans Positron (`tidyverse`, `ggplot2`), Python |
 | Rédiger | Quarto, Markdown, LaTeX ; pour un mémoire ou une thèse, un gabarit (voir « Les ressources ») |
 | Garder l'historique et collaborer | Git, GitHub |
+| Suivre l'avancement de son mémoire ou de sa thèse | la méthode Agile ; une feuille de route dans Notion (voir « Les ressources ») |
 | Protéger ses mots de passe et ses clés | un gestionnaire de mots de passe (voir le niveau 3) |
 | Faire travailler une IA sur ses données, ou s'en servir pour classer, annoter, transcrire | un modèle ouvert exécuté localement (Ollama, le catalogue de Hugging Face) ; voir « Les modèles ouverts et locaux » |
 | Citer ses outils | `citation()` dans R, le paquet `softbib`, la bibliographie du projet |
