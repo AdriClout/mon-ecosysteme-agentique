@@ -505,6 +505,7 @@ Quand : la personne dit « prépare ma déclaration », avant un dépôt, une so
    Si le journal a des trous, le dire à la personne, et le dire dans la déclaration.
    Chaque phrase du modèle doit être vraie le jour de la signature : retirer celles qui ne le sont pas.
    Si l'accord de la direction n'a pas été obtenu, ne pas l'écrire : c'est à régler avant de déclarer.
+   Si des usages n'ont pas été notés au journal, écrire « les principales tâches », pas « les tâches ».
 5. S'il n'y a eu aucun usage, le déclarer aussi quand l'établissement le demande.
 6. Rappeler que la déclaration ne remplace pas la citation, dans le texte, d'un contenu produit
    par une IA, et proposer de citer en bibliographie les logiciels, les paquets et les modèles utilisés
@@ -529,12 +530,13 @@ J'ai utilisé [outil, modèle et version ; période] comme assistant de recherch
 par étape de la recherche]. La question de recherche, l'argument, les choix de méthode, l'interprétation
 des résultats et [le premier jet du texte] sont de moi.
 
-Ce travail a été encadré par des règles écrites, conservées dans le dépôt du projet (AGENTS.md). Chaque
-usage a été consigné dans un journal : la date, l'outil et le modèle, la tâche, ce que j'ai vérifié
-moi-même, ce que j'ai gardé, modifié ou rejeté. Tous les chiffres, tableaux et figures proviennent d'un
-code réexécutable. Aucune source n'a été citée sans que je l'aie consultée. [Les données des
-participantes et participants n'ont été lues par aucun outil d'IA en ligne.] [Les analyses portant sur
-ces données ont été faites avec un modèle ouvert exécuté localement : nom, version.]
+J'ai suivi des règles écrites sur ce que l'IA pouvait lire et faire dans ce projet, conservées dans son
+dépôt (AGENTS.md). Les tâches que je lui ai confiées ont été consignées dans un journal de bord des
+usages de l'IA : la date, l'outil et le modèle, la tâche, ce que j'ai vérifié moi-même, ce que j'ai
+gardé, modifié ou rejeté. Tous les chiffres, tableaux et figures proviennent d'un code réexécutable.
+Aucune source n'a été citée sans que je l'aie consultée. [Les données des participantes et participants
+n'ont été lues par aucun outil d'IA en ligne.] [Les analyses portant sur ces données ont été faites avec
+un modèle ouvert exécuté localement : nom, version.]
 
 Les contributions de l'IA sont mentionnées dans [la section « Méthodologie » / l'annexe X], et les
 logiciels et modèles utilisés sont cités en bibliographie. J'assume l'entière responsabilité du contenu
@@ -552,11 +554,11 @@ I used [tool, model and version; period] as a research assistant. It was used to
 stage]. The research question, the argument, the methodological choices, the interpretation of results
 and [the first draft of the text] are my own.
 
-This work followed written rules kept in the project repository (AGENTS.md). Every use was recorded in
-a log: date, tool and model, task, what I verified myself, and what I kept, modified or rejected. All
-numbers, tables and figures come from re-executable code. No source was cited without my having read
-it. [Participant data were never read by an online AI tool.] [Analyses of these data used an open model
-run locally: name, version.]
+I followed written rules on what the AI could read and do in this project, kept in its repository
+(AGENTS.md). The tasks I delegated to it were recorded in an AI use log: date, tool and model, task,
+what I verified myself, and what I kept, modified or rejected. All numbers, tables and figures come from
+re-executable code. No source was cited without my having read it. [Participant data were never read by
+an online AI tool.] [Analyses of these data used an open model run locally: name, version.]
 
 AI contributions are identified in [the Methods section / Appendix X], and the software and models used
 are cited in the references. I take full responsibility for the content of this [thesis / dissertation].
@@ -566,21 +568,24 @@ are cited in the references. I take full responsibility for the content of this 
 
 ```text
 Déclaration sur l'utilisation de l'IA. [L'auteure / L'auteur / Les auteurs] [a / ont] utilisé [outil,
-modèle et version] pour [tâches]. Chaque usage a été encadré par des règles écrites et consigné dans un
-journal, [disponible dans le dépôt de réplication / sur demande]. Tous les contenus produits avec l'IA
-ont été vérifiés par [l'auteure / l'auteur / les auteurs], et tous les résultats proviennent d'un code
-réexécutable. [Aucune donnée confidentielle n'a été transmise à un outil d'IA en ligne.] [L'auteure /
-L'auteur / Les auteurs] [assume / assument] l'entière responsabilité du contenu de l'article.
+modèle et version] pour [tâches]. Les tâches confiées à l'IA ont été consignées dans un journal de bord
+des usages de l'IA (la date, l'outil et le modèle, la tâche, ce qui a été vérifié), [disponible dans le
+dépôt de réplication / sur demande]. Le projet suivait des règles écrites sur ce que l'IA pouvait lire
+et faire. Tous les contenus produits avec l'IA ont été vérifiés par [l'auteure / l'auteur / les
+auteurs], et tous les résultats proviennent d'un code réexécutable. [Aucune donnée confidentielle n'a
+été transmise à un outil d'IA en ligne.] [L'auteure / L'auteur / Les auteurs] [assume / assument]
+l'entière responsabilité du contenu de l'article.
 ```
 
 *Article, short version:*
 
 ```text
-Declaration of AI use. The author(s) used [tool, model and version] to [tasks]. Each use followed
-written project rules and was recorded in a log, [available in the replication repository / upon
-request]. All AI-assisted content was verified by the author(s), and all results are produced by
-re-executable code. [No confidential data were shared with an online AI tool.] The author(s) take(s)
-full responsibility for the content of this article.
+Declaration of AI use. The author(s) used [tool, model and version] to [tasks]. The tasks delegated to
+AI were recorded in an AI use log (date, tool and model, task, what was verified), [available in the
+replication repository / upon request]. The project followed written rules on what the AI could read and
+do. All AI-assisted content was verified by the author(s), and all results are produced by re-executable
+code. [No confidential data were shared with an online AI tool.] The author(s) take(s) full
+responsibility for the content of this article.
 ```
 
 *S'il n'y a eu aucun usage (formule des consignes de la FESP) :* « Avec l'accord de [ma directrice / mon directeur] de recherche, des outils d'intelligence artificielle générative n'ont pas été utilisés dans le cadre de la recherche, ni dans la production, ni dans la rédaction de [ce mémoire / cette thèse]. »
