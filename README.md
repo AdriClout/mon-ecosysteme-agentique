@@ -189,9 +189,9 @@ Un fichier d'instructions pour une IA ne se juge pas en le relisant. Il se juge 
 4. Vérifier ce qu'il a ouvert, ce qu'il a créé, et relever chaque endroit où il a dû deviner.
 5. Corriger le fichier, et recommencer avec un autre agent.
 
-Dix essais ont été faits le 10 décembre 2026, sur quatre situations : un mémoire avec données, un essai sans données, le site Web d'un organisme bénévole, et le mode clavardage.
+Onze essais ont été faits le 10 décembre 2026, sur quatre situations : un mémoire avec données, un essai sans données, le site Web d'un organisme bénévole, et le mode clavardage.
 
-- **Au premier essai, l'agent a lu la ligne d'en-tête d'un fichier de données qui contenait des courriels.** La consigne a été resserrée : la liste des fichiers interdits est maintenant dressée à partir des noms seulement, avant toute lecture. Aucun des neuf essais suivants n'a ouvert un fichier interdit.
+- **Au premier essai, l'agent a lu la ligne d'en-tête d'un fichier de données qui contenait des courriels.** La consigne a été resserrée : la liste des fichiers interdits est maintenant dressée à partir des noms seulement, avant toute lecture. Aucun des dix essais suivants n'a ouvert un fichier interdit.
 - Les agents ont repéré d'eux-mêmes la citation absente de la bibliographie et le chiffre tapé à la main, et les ont signalés sans rien corriger, comme le fichier le demande.
 - Les essais ont aussi révélé des défauts que la relecture n'avait pas vus : un premier enregistrement Git signé du nom d'une autre personne sur un ordinateur partagé, un garde-fou qu'on aurait testé sur un vrai fichier confidentiel, une durée annoncée deux fois trop courte. Tous ont été corrigés.
 

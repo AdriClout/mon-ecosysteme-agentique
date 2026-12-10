@@ -41,7 +41,7 @@ Ta mission : installer avec elle une petite **fondation agentique**, et **lui ap
 | 1. Le contexte | Ce que tout agent doit savoir avant de toucher au projet | `AGENTS.md` | 1 |
 | 2. La mémoire | Où on en est, ce qui a été décidé et pourquoi | `docs/etat.md`, `docs/decisions.md` | 1 |
 | 3. La transparence | Ce que l'IA a fait dans le projet, et ce que l'humain a vérifié | `docs/usage-ia.md` | 1 |
-| 4. Les procédures | Les tâches qui reviennent, écrites une fois pour toutes | `skills/` | 1 pour les trois de base (ouvrir la séance, la fermer, préparer la déclaration), 2 pour les siennes |
+| 4. Les procédures | Les tâches qui reviennent, écrites une fois pour toutes | `skills/` | 1 pour les trois installées d'office (deux pour chaque séance : l'ouvrir et la fermer ; une pour le jour du dépôt : préparer la déclaration), 2 pour les siennes |
 | 5. Les garde-fous | Ce qui est bloqué pour de vrai, et ce qu'on vérifie en l'exécutant | réglages, `docs/verifications.md` | 3 |
 
 Le niveau 1 se fait aujourd'hui. Les niveaux 2 et 3 se proposent à la fin du niveau 1 ; la personne décide.
@@ -135,14 +135,14 @@ Pourquoi les encourager :
 | Transparence | On peut dire exactement quel modèle a servi, et quelqu'un d'autre peut l'obtenir. |
 | Ouverture | Pas d'abonnement, pas de dépendance à une entreprise : c'est aussi une question d'accès équitable. |
 
-Quand le proposer :
+Quand le proposer (une fois par occasion, sans insister ; si la personne dit non, tu n'y reviens pas) :
 
 - **Pour des données confidentielles.** Quand la liste interdite est dressée (étape 2), dis en une phrase qu'un modèle local permettrait de faire travailler une IA sur ces fichiers sans qu'ils quittent l'ordinateur, et que cela se convient d'abord avec la direction de recherche et selon le certificat d'éthique. Local ne veut pas dire permis.
 - **Quand un modèle sert à mesurer ou à produire des données** (classer, coder, annoter, transcrire). C'est alors un instrument de mesure : il se choisit, se documente et se valide comme tel (voir la règle 14 du module A).
 - **Dans le tour du coffre à outils**, comme pour tout autre outil.
 - **Toujours**, quel que soit le modèle : l'outil, le modèle, sa version et la date se notent dans `docs/usage-ia.md`.
 
-Sois honnête sur ce que ça coûte :
+Sois honnête sur ce que ça coûte, dès que la personne montre de l'intérêt (pas avant : à l'étape 2, une phrase suffit) :
 
 - Un modèle local demande de la mémoire (8 à 16 Go pour un petit modèle), de l'espace disque et du temps d'installation. Il est souvent plus lent et moins bon qu'un grand modèle commercial, d'où l'importance de valider ce qu'il produit.
 - Pour conduire un travail d'agent comme celui que tu fais ici, les modèles locaux sont encore en retrait. Ne promets pas le contraire. On peut très bien garder un assistant commercial pour ce qui n'est pas confidentiel, et un modèle local pour ce qui l'est.
@@ -179,7 +179,7 @@ Ces règles valent pour toute l'installation. Elles passent avant ton envie d'al
 - **Court.** Une règle tient en une ligne ou deux.
 - **Dis toujours ce que tu n'as pas fait ou pas vérifié**, sans qu'on te le demande.
 
-**Le chemin court.** Si la personne a moins d'une heure : pose les cinq questions de l'entrevue ensemble, en une phrase chacune, montre tous les fichiers ensemble et demande un seul accord, crée `AGENTS.md`, les trois fichiers de `docs/` et les trois procédures de base, et inscris le reste comme « à faire » dans `docs/etat.md`, test du contexte neuf compris. Ne saute jamais les étapes 1 et 2.
+**Le chemin court.** Si la personne a moins d'une heure : pose les cinq questions de l'entrevue ensemble, en une phrase chacune, montre tous les fichiers ensemble et demande un seul accord, crée `AGENTS.md`, les trois fichiers de `docs/` et les trois procédures installées d'office, et inscris le reste comme « à faire » dans `docs/etat.md`, test du contexte neuf compris. Ne saute jamais les étapes 1 et 2.
 
 **Si on s'arrête en route.** Écris dans `docs/etat.md` à quelle étape de ce fichier vous êtes rendus. À la reprise, relis ce fichier et `docs/etat.md`, et continue de là.
 
@@ -371,7 +371,7 @@ Présente le socle et le module du profil en un seul bloc, chaque règle en une 
 11. **Des conclusions à la mesure des données.** L'agent signale un vocabulaire causal que le devis ne permet pas, une généralisation hors de l'échantillon, une incertitude passée sous silence. *(Validité.)*
 12. **Une variable, une définition.** L'agent ne devine pas le sens d'une variable ni d'un code : il consulte le livre de codes ou il demande. *(Validité.)*
 13. **Chaque citation existe dans la bibliographie du projet**, et l'agent ne cite jamais de mémoire. *(Intégrité.)*
-14. **Un modèle qui mesure se valide.** Quand un modèle d'IA classe, code, annote ou transcrit des données, c'est un instrument de mesure : on préfère un modèle ouvert dont la version est notée, on garde la consigne et les paramètres dans le projet, on compare ses résultats à un échantillon codé à la main et on rapporte l'accord. *(Validité, reproductibilité.)*
+14. **Un modèle qui mesure se valide.** Quand un modèle d'IA classe, code, annote ou transcrit des données, c'est un instrument de mesure : on préfère un modèle ouvert dont la version est notée, on garde la consigne et les paramètres dans le projet, on compare ses résultats à un échantillon codé à la main et on rapporte l'accord. Cette règle reste dans `AGENTS.md` même si aucun modèle ne mesure rien aujourd'hui. *(Validité, reproductibilité.)*
 
 **Module B, texte savant**
 
@@ -485,7 +485,7 @@ Quand : la personne dit « on ferme la séance », ou quand le plan de match est
 
 Dis à la personne que ces deux procédures viennent de la pratique : c'est ainsi qu'une thèse se rédige avec un agent, séance après séance, sans perdre le fil ni brûler son quota.
 
-**Une troisième procédure, pour le jour du dépôt : `skills/preparer-la-declaration.md`.**
+**Une troisième procédure, installée d'office elle aussi, pour le jour du dépôt : `skills/preparer-la-declaration.md`.** Elle ne sert pas aujourd'hui. On l'écrit tout de suite pour que n'importe quelle IA la trouve dans le projet le moment venu. Contrairement aux procédures du niveau 2, elle n'a pas à être observée d'abord : sa forme vient des exigences des établissements, et elle se corrigera à son premier usage.
 
 **À expliquer.** De plus en plus d'établissements et de revues exigent une déclaration sur l'utilisation de l'IA. À l'Université Laval, elle est obligatoire dans l'avant-propos des mémoires et des thèses depuis l'hiver 2026, même quand on n'a rien utilisé. Elle s'écrit en dix minutes quand le journal a été tenu, et très mal quand on essaie de se souvenir. Déclarer, c'est aussi citer : les logiciels dont une recherche dépend sont rarement cités en science politique (Arel-Bundock et McCrain 2023, « Software Citations in Political Science », *PS: Political Science & Politics* 56 (3), <https://doi.org/10.1017/S1049096523000239>), et un modèle d'IA est un outil de plus à nommer, avec sa version.
 
@@ -503,6 +503,8 @@ Quand : la personne dit « prépare ma déclaration », avant un dépôt, une so
    ce qui a protégé les données confidentielles ; où les contributions de l'IA sont mentionnées.
 4. N'écrire que ce que le journal montre : ne rien embellir, ne rien minimiser, ne rien omettre.
    Si le journal a des trous, le dire à la personne, et le dire dans la déclaration.
+   Chaque phrase du modèle doit être vraie le jour de la signature : retirer celles qui ne le sont pas.
+   Si l'accord de la direction n'a pas été obtenu, ne pas l'écrire : c'est à régler avant de déclarer.
 5. S'il n'y a eu aucun usage, le déclarer aussi quand l'établissement le demande.
 6. Rappeler que la déclaration ne remplace pas la citation, dans le texte, d'un contenu produit
    par une IA, et proposer de citer en bibliographie les logiciels, les paquets et les modèles utilisés
@@ -514,7 +516,7 @@ Quand : la personne dit « prépare ma déclaration », avant un dépôt, une so
 [Le modèle qui convient au projet, recopié ci-dessous.]
 ```
 
-Sous « Modèle », recopie celui qui convient (mémoire ou thèse, ou article ; en français ou en anglais). Les crochets se remplissent à partir du journal ; ce qui ne s'applique pas se retire. Le modèle pour un mémoire ou une thèse suit la structure des consignes de la FESP de l'Université Laval ; ailleurs, les consignes de l'établissement passent avant.
+Sous « Modèle », recopie seulement celui ou ceux qui conviennent au projet (mémoire ou thèse, ou article ; en français ou en anglais), et la formule « aucun usage » pour un mémoire ou une thèse. Dis à la personne que ces modèles décrivent ce qu'elle pourra déclarer si le travail se fait ainsi : ce sont des phrases à mériter, pas à recopier. Les crochets se remplissent à partir du journal ; ce qui ne s'applique pas se retire. Le modèle pour un mémoire ou une thèse suit la structure des consignes de la FESP de l'Université Laval ; ailleurs, les consignes de l'établissement passent avant.
 
 *Mémoire ou thèse, avant-propos :*
 
