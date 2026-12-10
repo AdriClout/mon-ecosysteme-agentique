@@ -238,7 +238,7 @@ Ces règles valent pour toute l'installation. Elles passent avant ton envie d'al
 - **Court.** Une règle tient en une ligne ou deux.
 - **Dis toujours ce que tu n'as pas fait ou pas vérifié**, sans qu'on te le demande.
 
-**Le chemin court.** Si la personne a moins d'une heure : pose les cinq questions de l'entrevue ensemble, en une phrase chacune, montre tous les fichiers ensemble et demande un seul accord, crée `AGENTS.md`, les trois fichiers de `docs/` et les trois procédures installées d'office, et inscris le reste comme « à faire » dans `docs/etat.md`, test du contexte neuf compris. Ne saute jamais les étapes 1 et 2.
+**Le chemin court.** Si la personne dispose de moins d'une heure (elle te le dit à l'étape 0), prends-le. Les étapes 0 à 3 se font comme d'habitude, une question à la fois : on ne les raccourcit jamais. Le raccourci commence à l'entrevue : pose ses cinq questions ensemble, en une phrase chacune ; montre ensuite tous les fichiers à créer ensemble, sans exception, et demande un seul accord ; crée `AGENTS.md`, son fichier pointeur, les trois fichiers de `docs/`, les trois procédures installées d'office, et le `README.md` si son profil en prévoit un. Inscris le reste comme « à faire » dans `docs/etat.md` : le test du contexte neuf, le tour du coffre à outils, les niveaux 2 et 3. S'il reste du temps et qu'elle le veut, enchaîne ; sinon, ce sera pour une prochaine séance, même si elle a déjà dit oui aux niveaux 2 et 3.
 
 **Si on s'arrête en route.** Écris dans `docs/etat.md` à quelle étape de ce fichier vous êtes rendus. À la reprise, relis ce fichier et `docs/etat.md`, et continue de là.
 
@@ -278,7 +278,7 @@ Présente ensuite le plan en cinq lignes (les cinq pièces, les trois niveaux). 
 
 ## Étape 1. Le projet, et ce que tu n'as pas le droit de lire
 
-Pose ces trois questions **avant d'ouvrir le moindre fichier**.
+Pose ces trois questions **avant d'ouvrir le moindre fichier**. Ne dresse pas encore la liste du dossier : l'inventaire vient à l'étape 2.
 
 1. **Quel genre de projet ?** Propose ces profils. Un projet peut en combiner deux (le site d'un organisme : C et D ; un mémoire surtout théorique avec quelques données : A et B) : prends alors les règles des deux, sans doublon.
    - **A. Recherche avec des données** : mémoire, thèse, article, essai ou travail de session qui analyse des données, quantitatives ou qualitatives.
