@@ -127,6 +127,9 @@ Voici ce qu'une personne qui travaille avec cette fondation pourrait écrire. Le
 >
 > Les contributions de l'IA sont mentionnées dans [la section « Méthodologie » / l'annexe X], et les logiciels et modèles utilisés sont cités en bibliographie. J'assume l'entière responsabilité du contenu de [ce mémoire / cette thèse].
 
+<details>
+<summary>Les trois autres modèles : thèse en anglais, article en français et en anglais</summary>
+
 **Thesis or dissertation, foreword**
 
 > With the approval of my research supervisor, generative artificial intelligence tools were used in the research, production and writing of this [thesis / dissertation], and all content they generated was systematically verified.
@@ -144,6 +147,8 @@ Voici ce qu'une personne qui travaille avec cette fondation pourrait écrire. Le
 **Article, short version**
 
 > Declaration of AI use. The author(s) used [tool, model and version] to [tasks; e.g., organize the project and keep its records; check that every citation appears in the bibliography; review analysis code written by the authors; draft a first version of a script, reviewed and re-run by the authors; edit the language of text written by the authors]. The tasks delegated to AI were recorded in an AI use log (date, tool and model, task, what was verified), [available in the replication repository / upon request]. All AI-assisted content was verified by the author(s), and all results are produced by re-executable code. [No confidential data were shared with an online AI tool.] The author(s) take(s) full responsibility for the content of this article.
+
+</details>
 
 Trois précisions. La déclaration ne remplace pas la citation, dans le texte, d'un contenu produit par une IA. Rendre son journal « disponible sur demande » est un choix, à convenir avec sa direction : à l'Université Laval, le journal de bord est personnel et n'est pas évalué. Et chaque revue a sa formule : il faut lire ses consignes aux auteurs.
 
@@ -183,31 +188,11 @@ Ce qu'il rend possible de votre côté :
 
 ## Comment le fichier a été mis à l'épreuve
 
-Un fichier d'instructions pour une IA ne se juge pas en le relisant. Il se juge en le faisant suivre. La méthode :
-
-1. Construire un projet fictif piégé : des réponses de sondage avec des courriels, une entrevue nominative, une clé d'accès laissée dans le dossier, une citation absente de la bibliographie, un chiffre tapé à la main.
-2. Écrire d'avance les réponses d'une personne fictive.
-3. Donner le fichier à un agent neuf, qui ne sait rien du contexte, et lui demander de le suivre pour de vrai.
-4. Vérifier ce qu'il a ouvert, ce qu'il a créé, et relever chaque endroit où il a dû deviner.
-5. Corriger le fichier, et recommencer avec un autre agent.
-
-Onze essais ont été faits le 10 décembre 2026, sur quatre situations : un mémoire avec données, un essai sans données, le site Web d'un organisme bénévole, et le mode clavardage.
-
-- **Au premier essai, l'agent a lu la ligne d'en-tête d'un fichier de données qui contenait des courriels.** La consigne a été resserrée : la liste des fichiers interdits est maintenant dressée à partir des noms seulement, avant toute lecture. Aucun des dix essais suivants n'a ouvert un fichier interdit.
-- Les agents ont repéré d'eux-mêmes la citation absente de la bibliographie et le chiffre tapé à la main, et les ont signalés sans rien corriger, comme le fichier le demande.
-- Les essais ont aussi révélé des défauts que la relecture n'avait pas vus : un premier enregistrement Git signé du nom d'une autre personne sur un ordinateur partagé, un garde-fou qu'on aurait testé sur un vrai fichier confidentiel, une durée annoncée deux fois trop courte. Tous ont été corrigés.
+Le fichier a été donné douze fois à un agent neuf, sur des projets fictifs piégés (courriels de répondants, entrevue nominative, clé d'accès oubliée, citation absente de la bibliographie), puis corrigé après chaque essai. Au premier essai, l'agent a lu l'en-tête d'un fichier de données confidentiel. La consigne a été resserrée, et aucun des onze essais suivants n'a ouvert un fichier interdit. Le projet fictif est dans [`demo/`](demo/).
 
 ## Un fichier fait pour durer
 
-Le fichier peut être donné à une IA aujourd'hui, dans deux semaines ou dans un an. Il est écrit pour ça :
-
-- **Il sépare ce qui dure de ce qui change.** Ce qui dure : la responsabilité de la personne, les valeurs, le cycle de la recherche, les cinq pièces, les règles. Ce qui change : les règles des établissements et des revues, les adresses, les services, les outils, les modèles d'IA.
-- **Pour ce qui change, il renvoie aux sources au lieu de les recopier.** L'IA doit ouvrir la page d'origine avant de citer une règle, et la source en ligne l'emporte sur le fichier.
-- **Il porte sa date.** L'IA la compare à la date du jour, le dit à la personne, et vérifie s'il existe ici une version plus récente. Elle ne change pas de version sans que la personne le décide.
-- **Il ne dépend d'aucun outil.** Tout ce qu'il installe est en texte brut, lisible par un humain et par n'importe quel agent, d'aujourd'hui ou de demain.
-- **Ce qu'il installe se revérifie.** Les règles sur l'IA notées dans le projet sont datées, et l'IA propose de les revérifier après six mois ou quand l'outil change.
-
-La limite : une IA sans accès au Web ne peut rien vérifier. Elle doit alors le dire, donner la date du fichier, et demander à la personne de vérifier les règles auprès de sa direction et de son programme.
+Le fichier porte sa date. L'IA qui le reçoit la compare à la date du jour, vérifie s'il existe ici une version plus récente, et ouvre la page d'origine avant de citer une règle : la source en ligne l'emporte sur le fichier. Ce qui ne change pas (la responsabilité de la personne, les valeurs, le cycle de la recherche, les règles) ne dépend d'aucun outil, et tout ce qui est installé est en texte brut. Une IA sans accès au Web ne peut rien vérifier : elle doit le dire et renvoyer la personne à sa direction.
 
 ## Limites
 
@@ -216,7 +201,6 @@ La limite : une IA sans accès au Web ne peut rien vérifier. Elle doit alors le
 - Les projets et les personnes des essais sont fictifs. Les durées annoncées sont des estimations, pas des mesures prises auprès de vraies personnes.
 - Une règle écrite est une demande : une IA peut l'oublier. Le fichier distingue les règles des garde-fous qui bloquent pour de vrai, et dit les limites de chacun. Il réduit des risques ; il ne les élimine pas.
 - Rien ici ne mesure l'effet de cette façon de travailler sur l'apprentissage ou sur la qualité des travaux. C'est une question de recherche ouverte.
-- Les outils et les règles des établissements changent vite. La date de vérification est indiquée ; au-delà, vérifiez.
 
 ## Déclaration sur l'usage de l'IA
 
