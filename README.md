@@ -10,8 +10,8 @@ Les IA dites « agentiques » lisent les fichiers d'un projet, en écrivent et e
 
 ## Trois principes
 
-- **La personne est responsable.** L'IA est un outil : ni auteure, ni responsable, ni caution. La personne répond de tout ce qui se fait dans son projet, comme si elle l'avait fait elle-même. L'IA doit le dire en commençant, l'écrire dans les règles du projet et le redire à la fin.
-- **Ce fichier n'autorise rien.** Les règles de l'établissement, du programme, de la direction de recherche, du comité d'éthique, de la revue et, pour un travail noté, de la personne qui l'évalue passent avant lui. Si l'IA est interdite pour un travail, elle a pour consigne de ne pas le faire. Si la personne ne sait pas ce qui est permis, l'IA installe, explique, vérifie et signale, mais ne produit rien qui sera remis.
+- **La personne est responsable.** L'IA est un outil. La personne répond de ce qui se fait dans son projet, comme si elle l'avait fait elle-même.
+- **Les règles de l'établissement passent avant.** Celles du programme, de la direction de recherche, du comité d'éthique, de la revue ou, pour un travail noté, de la personne qui l'évalue. Si l'IA n'est pas permise pour un travail, elle ne le fait pas. Si ce n'est pas clair, elle installe, explique et vérifie, sans rien produire qui sera remis.
 - **Le but est une meilleure science, pas une science plus rapide.** Plus transparente, plus reproductible, plus rigoureuse, plus ouverte.
 
 ## Comment s'en servir
@@ -46,7 +46,7 @@ Cette fondation applique au travail avec une IA ce que la science demande déjà
 
 | Valeur | Ce que le fichier exige |
 |---|---|
-| **Transparence** | Un journal tenu à chaque séance, avec l'outil, le modèle et sa version. Les logiciels et les modèles se citent. L'IA n'aide jamais à cacher son usage : pas de réécriture pour tromper un détecteur, pas de déclaration arrangée. |
+| **Transparence** | Un journal tenu à chaque séance, avec l'outil, le modèle et sa version. Les logiciels et les modèles se citent. L'IA n'aide pas à cacher son usage (réécrire pour tromper un détecteur, arranger une déclaration). |
 | **Reproductibilité** | Aucun chiffre tapé à la main : chaque nombre, tableau et figure sort d'un code qu'on peut réexécuter. Les données d'origine ne se modifient jamais. |
 | **Validité** | Rien d'inventé : ni source, ni citation, ni fait, ni chiffre. Chaque analyse est notée « prévue » ou « exploratoire ». L'IA ne propose jamais de retirer des cas ou de changer un modèle pour obtenir un résultat. |
 | **Intégrité et éthique** | Ce qui est confidentiel n'est pas lu par l'IA. Le certificat d'éthique, l'entente d'accès, le consentement et le droit d'auteur passent avant la tâche. |
