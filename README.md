@@ -2,6 +2,10 @@
 
 Un fichier à donner à votre IA pour encadrer son travail dans un projet de recherche : mémoire, thèse, essai, article, ou tout autre projet de longue durée.
 
+> **D'abord, l'accord de votre direction de recherche.** À l'Université Laval, pour un mémoire ou une thèse, c'est une règle, pas un conseil. La FESP l'écrit : « Vous devez obtenir son approbation quant au recours aux outils d'IA générative ». La déclaration obligatoire de l'avant-propos commence d'ailleurs par « Avec l'accord de [ma directrice / mon directeur] de recherche ». Une direction peut refuser, et un usage non autorisé peut être traité comme une aide non autorisée au sens du Règlement disciplinaire. Pour un travail de cours, c'est la personne qui enseigne qui décide. Ce fichier ne remplace pas cet accord : il aide à le préparer, à le respecter et à en rendre compte.
+>
+> Sources : [FESP, *Utilisation responsable de l'intelligence artificielle générative*](https://www.fesp.ulaval.ca/memoires-et-theses/utilisation-responsable-de-lintelligence-artificielle-generative) ; [consignes de la déclaration obligatoire (PDF)](https://www.fesp.ulaval.ca/system/files/public/memoires-theses/declaration_obligatoire_IA_generative.pdf).
+
 Les IA dites « agentiques » lisent les fichiers d'un projet, en écrivent et exécutent du code. Elles sont déjà dans les ordinateurs des étudiantes et des étudiants. La question utile n'est plus de savoir si elles serviront en recherche, mais à quelles conditions.
 
 [`mon-ecosysteme-agentique.md`](mon-ecosysteme-agentique.md) est une réponse concrète : un fichier d'instructions, en français courant. L'IA qui le reçoit pose quelques questions, puis installe dans le dossier du projet des règles écrites, une mémoire, un journal de l'usage de l'IA et des vérifications. Il a été préparé pour le cours POL-6078, *Outils numériques de recherche en sciences sociales* (Université Laval, automne 2026), et s'appuie sur le [*Livre d'outils*](https://clessn.github.io/livre-outils/) du cours.
