@@ -4,15 +4,15 @@ Un fichier à donner à votre IA pour encadrer son travail dans un projet de rec
 
 > Ce fichier est une proposition faite dans un cours. Il n'est pas approuvé officiellement par l'Université Laval, et le suivre ne garantit pas qu'un usage de l'IA sera accepté : les règles officielles sont sur le [site de la FESP](https://www.fesp.ulaval.ca/memoires-et-theses/utilisation-responsable-de-lintelligence-artificielle-generative). Pour un mémoire ou une thèse, la FESP exige de convenir de l'usage de l'IA avec sa direction de recherche ; la [déclaration de l'avant-propos](https://www.fesp.ulaval.ca/system/files/public/memoires-theses/declaration_obligatoire_IA_generative.pdf) commence par « Avec l'accord de ma directrice ou de mon directeur de recherche ».
 
-Les IA dites « agentiques » lisent les fichiers d'un projet, en écrivent et exécutent du code. Elles sont déjà dans les ordinateurs des étudiantes et des étudiants. La question utile n'est plus de savoir si elles serviront en recherche, mais à quelles conditions.
+Les IA dites « agentiques » lisent les fichiers d'un projet, en écrivent et exécutent du code. Beaucoup d'étudiantes et d'étudiants s'en servent déjà. Ce dépôt propose un cadre pour le faire correctement.
 
-[`mon-ecosysteme-agentique.md`](mon-ecosysteme-agentique.md) est une réponse concrète : un fichier d'instructions, en français courant. L'IA qui le reçoit pose quelques questions, puis installe dans le dossier du projet des règles écrites, une mémoire, un journal de l'usage de l'IA et des vérifications. Il a été préparé pour le cours POL-6078, *Outils numériques de recherche en sciences sociales* (Université Laval, automne 2026), et s'appuie sur le [*Livre d'outils*](https://clessn.github.io/livre-outils/) du cours.
+[`mon-ecosysteme-agentique.md`](mon-ecosysteme-agentique.md) est un fichier d'instructions, en français courant. L'IA qui le reçoit pose quelques questions, puis installe dans le dossier du projet des règles écrites, une mémoire, un journal de l'usage de l'IA et des vérifications. Il a été préparé pour le cours POL-6078, *Outils numériques de recherche en sciences sociales* (Université Laval, automne 2026), et s'appuie sur le [*Livre d'outils*](https://clessn.github.io/livre-outils/) du cours.
 
 ## Trois principes
 
 - **La personne est responsable.** L'IA est un outil. La personne répond de ce qui se fait dans son projet, comme si elle l'avait fait elle-même.
 - **Les règles de l'établissement passent avant.** Celles du programme, de la direction de recherche, du comité d'éthique, de la revue ou, pour un travail noté, de la personne qui l'évalue. Si l'IA n'est pas permise pour un travail, elle ne le fait pas. Si ce n'est pas clair, elle installe, explique et vérifie, sans rien produire qui sera remis.
-- **Le but est une meilleure science, pas une science plus rapide.** Plus transparente, plus reproductible, plus rigoureuse, plus ouverte.
+- **L'IA sert à faire une meilleure science** : plus transparente, plus reproductible, plus rigoureuse, plus ouverte.
 
 ## Comment s'en servir
 
@@ -34,7 +34,7 @@ Comptez environ une heure, ou une trentaine de minutes par le chemin court. À s
 | La mémoire | Où on en est ; ce qui a été décidé, et pourquoi | `docs/etat.md`, `docs/decisions.md` |
 | La transparence | Le journal de l'usage de l'IA : la date, l'outil et le modèle, la tâche, ce que la personne a vérifié elle-même, ce qu'elle a gardé ou rejeté | `docs/usage-ia.md` |
 | Les procédures | Ouvrir une séance, la fermer, préparer la déclaration sur l'utilisation de l'IA ; plus tard, les tâches qui reviennent | `skills/` |
-| Les garde-fous (en option, après l'installation de base) | Ce qui est bloqué pour de vrai, et ce qu'on exécute avant de dire qu'un travail est fini | réglages, `docs/verifications.md` |
+| Les garde-fous (en option, après l'installation de base) | Ce que l'outil bloque réellement, et ce qu'on exécute avant de dire qu'un travail est fini | réglages, `docs/verifications.md` |
 
 Ce sont des fichiers de texte ordinaires, lisibles par un humain et par n'importe quelle IA. Ils ne dépendent d'aucune entreprise et se conservent avec le projet. Le fichier s'adapte à quatre profils (recherche avec des données, texte savant, code ou site Web, autre projet) : un socle de sept règles vaut pour tous, et chaque profil ajoute les siennes.
 
@@ -48,12 +48,12 @@ Cette fondation applique au travail avec une IA ce que la science demande déjà
 |---|---|
 | **Transparence** | Un journal tenu à chaque séance, avec l'outil, le modèle et sa version. Les logiciels et les modèles se citent. L'IA n'aide pas à cacher son usage (réécrire pour tromper un détecteur, arranger une déclaration). |
 | **Reproductibilité** | Aucun chiffre tapé à la main : chaque nombre, tableau et figure sort d'un code qu'on peut réexécuter. Les données d'origine ne se modifient jamais. |
-| **Validité** | Rien d'inventé : ni source, ni citation, ni fait, ni chiffre. Chaque analyse est notée « prévue » ou « exploratoire ». L'IA ne propose jamais de retirer des cas ou de changer un modèle pour obtenir un résultat. |
+| **Validité** | Aucune source, citation ou donnée inventée. Chaque analyse est notée « prévue » ou « exploratoire ». L'IA ne propose jamais de retirer des cas ou de changer un modèle pour obtenir un résultat. |
 | **Intégrité et éthique** | Ce qui est confidentiel n'est pas lu par l'IA. Le certificat d'éthique, l'entente d'accès, le consentement et le droit d'auteur passent avant la tâche. |
 | **Autonomie** | La personne décide, interprète et signe. Avant de déléguer : suis-je capable de faire cette tâche moi-même ? de juger ce qu'on me rend ? qu'est-ce que je perds à ne pas la faire ? |
 | **Ouverture** | À qualité égale, des formats ouverts, des logiciels libres et des modèles ouverts. |
 
-Une règle traverse tout le fichier : **prouver, pas décrire**. Une vérification, c'est une commande exécutée et son résultat, pas « j'ai relu, ça semble correct ». Et l'IA dit toujours ce qu'elle n'a pas vérifié.
+Partout, l'IA doit montrer ses vérifications (la commande exécutée et son résultat) et dire ce qu'elle n'a pas vérifié.
 
 ## Données confidentielles, modèles ouverts et locaux
 
@@ -61,7 +61,7 @@ Faire lire un fichier à une IA en ligne, c'est le transmettre à un tiers. Pour
 
 Le fichier demande aussi à l'IA d'encourager, sans les imposer, les modèles **ouverts** (leurs poids sont publiés : on peut noter leur version et les réexécuter) et **locaux** (ils s'exécutent sur l'ordinateur de la personne ou un serveur de son établissement : rien ne sort) :
 
-- **Pour les données confidentielles**, c'est la seule façon de faire travailler une IA sans transmettre les données. Local ne veut pas dire permis : cela se convient d'abord avec la direction et selon le certificat d'éthique.
+- **Pour les données confidentielles**, c'est la seule façon de faire travailler une IA sans transmettre les données. Même en local, cela se convient d'abord avec la direction et selon le certificat d'éthique.
 - **Pour la reproductibilité**, un modèle commercial change ou disparaît sans préavis ; un modèle ouvert dont la version est notée se réexécute dans cinq ans.
 - **Quand un modèle mesure** (classer, coder, annoter, transcrire), c'est un instrument : on garde la consigne et les paramètres, on compare à un échantillon codé à la main et on rapporte l'accord.
 
@@ -69,7 +69,7 @@ L'IA doit être honnête sur les coûts : un modèle local demande du matériel 
 
 ## Éthique et règles de l'établissement
 
-Le fichier ne remplace ni une direction de recherche, ni un comité d'éthique, ni une bibliothèque : il y renvoie. Il recoupe les dix principes directeurs de l'Université Laval sur l'IA en recherche (validation humaine, protection et localisation des données, transparence sur les outils, « leurs paramètres, versions et limites », jugement humain). Il sert aussi ce que la FESP demande pour un mémoire ou une thèse : convenir de tout usage avec sa direction, tenir un journal de bord, et, depuis l'hiver 2026, déclarer son usage dans l'avant-propos.
+Pour ce qui relève de la direction de recherche, du comité d'éthique ou de la bibliothèque, le fichier y renvoie. Il recoupe les dix principes directeurs de l'Université Laval sur l'IA en recherche (validation humaine, protection et localisation des données, transparence sur les outils, « leurs paramètres, versions et limites », jugement humain). Il sert aussi ce que la FESP demande pour un mémoire ou une thèse : convenir de tout usage avec sa direction, tenir un journal de bord, et, depuis l'hiver 2026, déclarer son usage dans l'avant-propos.
 
 <details>
 <summary><b>Les ressources vers lesquelles l'IA redirige</b> (Université Laval)</summary>
@@ -134,9 +134,9 @@ La déclaration ne remplace pas la citation, dans le texte, d'un contenu produit
 Ce fichier ne prend pas position sur la place de l'IA dans votre cours ou votre équipe. Cette décision vous revient, et l'IA a pour consigne de la respecter. Il vise le cas où l'usage est permis, en tout ou en partie, et où l'on veut qu'il soit bien fait. De votre côté, il permet de :
 
 - **Convenir des règles par écrit.** Ce qui est permis, interdit et à déclarer s'inscrit dans `AGENTS.md`. Si la personne ne connaît pas vos règles, elle repart avec la question à vous poser.
-- **Voir ce qui a été fait.** Vous pouvez convenir avec la personne de lire `docs/decisions.md` et, si elle y consent, `docs/usage-ia.md` (à l'Université Laval, le journal de bord est personnel et n'est pas évalué). Les colonnes « ce que j'ai vérifié moi-même » et « gardé, modifié ou rejeté » sont remplies par la personne, pas par l'IA.
+- **Voir ce qui a été fait.** Vous pouvez convenir avec la personne de lire `docs/decisions.md` et, si elle y consent, `docs/usage-ia.md` (à l'Université Laval, le journal de bord est personnel et n'est pas évalué). Les colonnes « ce que j'ai vérifié moi-même » et « gardé, modifié ou rejeté » sont remplies par la personne.
 - **Protéger l'apprentissage.** La personne nomme les tâches qu'elle tient à faire elle-même (formuler l'argument, interpréter les résultats, écrire le premier jet), et elles deviennent une règle du projet.
-- **Adapter.** Les règles sont du texte : retirez-en, ajoutez-en, durcissez-les, et redistribuez votre version.
+- **Adapter.** Vous pouvez retirer, ajouter ou durcir des règles, et redistribuer votre version.
 
 ## Sur quoi ça s'appuie
 
@@ -144,7 +144,7 @@ Ce fichier ne prend pas position sur la place de l'IA dans votre cours ou votre 
 - **Le *Livre d'outils*** (Bibeau-Gagnon, Cloutier et Dufresne, 2026) : le cycle de la recherche, les six critères de choix d'un outil, et la distinction entre *produire* (demander à l'IA ce qu'on n'aurait pas su faire) et *peaufiner* (lui faire améliorer ce qu'on a déjà fait).
 - **La citation des outils.** Arel-Bundock et McCrain (2023) montrent que les logiciels dont dépend la science politique sont très utilisés et rarement cités. Le fichier étend leur proposition aux modèles d'IA, avec leur version.
 - **La dette cognitive.** Kosmyna et ses collègues (2025, prépublication) : chez 54 personnes qui rédigent un essai, l'activité cérébrale, la mémoire du texte et le sentiment d'en être l'auteur sont plus faibles avec un modèle de langue. D'où les trois questions à se poser avant de déléguer.
-- **L'IA et la reproductibilité.** Brodeur et ses collègues (2026) : pour vérifier la reproductibilité d'articles, les équipes assistées par l'IA font mieux que les équipes menées par l'IA, mais pas mieux que les équipes humaines. La personne reste au centre.
+- **L'IA et la reproductibilité.** Brodeur et ses collègues (2026) : pour vérifier la reproductibilité d'articles, les équipes assistées par l'IA font mieux que les équipes menées par l'IA, mais pas mieux que les équipes humaines.
 - **L'IA et l'éventail de la science.** Hao, Xu, Li et Evans (2026) : les outils d'IA augmentent l'impact des scientifiques, mais resserrent l'éventail des sujets. La question, l'argument et l'interprétation restent ceux de la personne.
 - **La science ouverte.** La Recommandation de l'UNESCO (2021) et les principes FAIR (Wilkinson et al., 2016).
 - **Une pratique d'ingénierie.** La structure en cinq pièces vient de la démarche appliquée au code de la Vitrine démocratique, à la CLESSN, à la suite d'un diagnostic de NordAI.
@@ -172,17 +172,17 @@ Ce fichier ne prend pas position sur la place de l'IA dans votre cours ou votre 
 **Limites.**
 
 - Tous les essais ont été faits avec des modèles Claude, sur des projets et des personnes fictifs. Aucun avec Codex, Cursor, Gemini ou un modèle local. Les retouches postérieures au douzième essai n'ont pas été éprouvées.
-- Une règle écrite est une demande : une IA peut l'oublier. Le fichier réduit des risques ; il ne les élimine pas.
+- Une IA peut oublier une règle écrite : le fichier réduit les risques sans les éliminer.
 - Une IA sans accès au Web ne peut pas vérifier les règles en vigueur. Elle doit le dire et renvoyer la personne à sa direction.
 - Rien ici ne mesure l'effet de cette façon de travailler sur l'apprentissage ou la qualité des travaux. C'est une question de recherche ouverte.
 
 ## Déclaration sur l'usage de l'IA
 
-Ce dépôt applique ce qu'il recommande. Le fichier, ce README et le projet de démonstration ont été rédigés avec Claude (Anthropic), à partir des demandes, des corrections et des décisions d'Adrien Cloutier, puis mis à l'épreuve par des agents du même outil. Adrien Cloutier en a dirigé le contenu et en répond.
+Le fichier, ce README et le projet de démonstration ont été rédigés avec Claude (Anthropic), à partir des demandes, des corrections et des décisions d'Adrien Cloutier, puis mis à l'épreuve par des agents du même outil. Adrien Cloutier en a dirigé le contenu et en répond.
 
 ## Contribuer, citer, réutiliser
 
-Les corrections et les suggestions sont bienvenues, par un ticket (*issue*) ou une modification proposée (*pull request*). Si votre IA bute quelque part en suivant le fichier, c'est exactement ce qu'il est utile de rapporter.
+Les corrections et les suggestions sont bienvenues, par un ticket (*issue*) ou une modification proposée (*pull request*). Si votre IA bute quelque part en suivant le fichier, dites-le.
 
 Pour citer : Cloutier, Adrien. 2026. *Mon écosystème agentique : un fichier pour encadrer le travail d'une IA dans un projet de recherche*. Université Laval, cours POL-6078.
 
