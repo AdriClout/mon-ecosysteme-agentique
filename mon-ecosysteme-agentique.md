@@ -6,7 +6,7 @@
 
 **Ce que c'est.** Un fichier d'instructions pour ton IA. Tu le lui donnes, et elle installe avec toi, dans le dossier de ton projet, de quoi travailler ensemble pendant des mois : elle saura ce qu'est ton projet, où tu en es, ce qu'elle n'a pas le droit de faire, et vous garderez la trace de ce qu'elle a fait.
 
-**Avant de commencer.** Ce fichier est une proposition faite dans un cours : il n'est pas approuvé officiellement par l'Université Laval. Tu restes responsable de ce que l'IA fait dans ton projet, et les règles de ton université, de ton programme et de ta direction de recherche passent avant lui. Pour un mémoire ou une thèse, la FESP exige de convenir de l'usage de l'IA avec ta direction (<https://www.fesp.ulaval.ca/memoires-et-theses/utilisation-responsable-de-lintelligence-artificielle-generative>) ; pour un travail de cours, vois avec la personne qui enseigne.
+**Avant de commencer.** Ce fichier est une proposition faite dans le cours POL-6078, *Outils numériques de recherche en sciences sociales* : il n'est pas approuvé officiellement par l'Université Laval. Tu restes responsable de ce que l'IA fait dans ton projet, et les règles de ton université, de ton programme et de ta direction de recherche passent avant lui. Pour un mémoire ou une thèse, la FESP exige de convenir de l'usage de l'IA avec ta direction (<https://www.fesp.ulaval.ca/memoires-et-theses/utilisation-responsable-de-lintelligence-artificielle-generative>) ; pour un travail de cours, vois avec la personne qui enseigne.
 
 **L'esprit.** L'IA sert ici à faire une meilleure science : plus transparente, plus reproductible, plus rigoureuse, plus ouverte. Le fichier s'appuie sur le *Livre d'outils* du cours, surtout son chapitre 9.
 

@@ -2,11 +2,11 @@
 
 Un fichier à donner à votre IA pour encadrer son travail dans un projet de recherche : mémoire, thèse, essai, article, ou tout autre projet de longue durée.
 
-> Ce fichier est une proposition faite dans un cours. Il n'est pas approuvé officiellement par l'Université Laval, et le suivre ne garantit pas qu'un usage de l'IA sera accepté : les règles officielles sont sur le [site de la FESP](https://www.fesp.ulaval.ca/memoires-et-theses/utilisation-responsable-de-lintelligence-artificielle-generative). Pour un mémoire ou une thèse, la FESP exige de convenir de l'usage de l'IA avec sa direction de recherche ; la [déclaration de l'avant-propos](https://www.fesp.ulaval.ca/system/files/public/memoires-theses/declaration_obligatoire_IA_generative.pdf) commence par « Avec l'accord de ma directrice ou de mon directeur de recherche ».
+> Ce fichier est une proposition faite dans mon cours POL-6078, *Outils numériques de recherche en sciences sociales* (Université Laval, automne 2026). Il n'est pas approuvé officiellement par l'Université Laval, et le suivre ne garantit pas qu'un usage de l'IA sera accepté : les règles officielles sont sur le [site de la FESP](https://www.fesp.ulaval.ca/memoires-et-theses/utilisation-responsable-de-lintelligence-artificielle-generative). Pour un mémoire ou une thèse, la FESP exige de convenir de l'usage de l'IA avec sa direction de recherche ; la [déclaration de l'avant-propos](https://www.fesp.ulaval.ca/system/files/public/memoires-theses/declaration_obligatoire_IA_generative.pdf) commence par « Avec l'accord de ma directrice ou de mon directeur de recherche ».
 
 Les IA dites « agentiques » lisent les fichiers d'un projet, en écrivent et exécutent du code. Beaucoup d'étudiantes et d'étudiants s'en servent déjà. Ce dépôt propose un cadre pour le faire correctement.
 
-[`mon-ecosysteme-agentique.md`](mon-ecosysteme-agentique.md) est un fichier d'instructions, en français courant. L'IA qui le reçoit pose quelques questions, puis installe dans le dossier du projet des règles écrites, une mémoire, un journal de l'usage de l'IA et des vérifications. Il a été préparé pour le cours POL-6078, *Outils numériques de recherche en sciences sociales* (Université Laval, automne 2026), et s'appuie sur le [*Livre d'outils*](https://clessn.github.io/livre-outils/) du cours.
+[`mon-ecosysteme-agentique.md`](mon-ecosysteme-agentique.md) est un fichier d'instructions, en français courant. L'IA qui le reçoit pose quelques questions, puis installe dans le dossier du projet des règles écrites, une mémoire, un journal de l'usage de l'IA et des vérifications. Il s'appuie sur le [*Livre d'outils*](https://clessn.github.io/livre-outils/) du cours.
 
 ## Trois principes
 
