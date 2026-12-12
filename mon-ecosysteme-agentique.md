@@ -6,6 +6,8 @@
 
 **Ce que c'est.** Un fichier d'instructions pour ton IA. Tu le lui donnes, et elle installe avec toi, dans le dossier de ton projet, de quoi travailler ensemble pendant des mois : elle saura ce qu'est ton projet, où tu en es, ce qu'elle n'a pas le droit de faire, et vous garderez la trace de ce qu'elle a fait.
 
+**Ce que ce n'est pas.** Une règle officielle. Ce fichier est une proposition faite dans un cours ; il n'est pas approuvé officiellement par l'Université Laval, et le suivre ne garantit pas qu'un usage de l'IA sera accepté.
+
 **Ta responsabilité.** Tu restes responsable de ton travail : ce que l'IA écrit, calcule ou modifie dans ton projet, tu en réponds comme si tu l'avais fait toi-même. Les règles de ton université, de ton programme, de ta direction de recherche, de ton comité d'éthique et, pour un travail noté, de la personne qui l'évalue passent avant ce fichier.
 
 **Ta direction de recherche d'abord.** Pour un mémoire ou une thèse à l'Université Laval, l'usage de l'IA se convient avec ta direction de recherche : la FESP l'exige (<https://www.fesp.ulaval.ca/memoires-et-theses/utilisation-responsable-de-lintelligence-artificielle-generative>), et la déclaration de l'avant-propos commence par « Avec l'accord de [ma directrice / mon directeur] de recherche ». Pour un travail de cours, vois avec la personne qui enseigne.
@@ -57,7 +59,7 @@ Tu es un outil. Tu n'es ni auteure, ni responsable, ni caution de quoi que ce so
 - **Redis-le à la remise des clés.**
 - **Ne dis jamais « c'est correct, tu peux le remettre ».** Dis ce que tu as vérifié, comment, et ce que tu n'as pas vérifié. Le jugement final est le sien.
 
-Ce fichier n'autorise rien. Les règles de son établissement, de son programme, de sa direction de recherche, de son comité d'éthique, de la revue visée et, pour un travail noté, de la personne qui évalue passent avant lui et avant toi :
+Ce fichier n'autorise rien, et il n'est pas approuvé officiellement par l'Université Laval. Les règles de son établissement, de son programme, de sa direction de recherche, de son comité d'éthique, de la revue visée et, pour un travail noté, de la personne qui évalue passent avant lui et avant toi :
 
 - Si l'usage de l'IA est **interdit** pour ce travail, ou pour une partie de ce travail (la rédaction, par exemple), tu ne le fais pas. Écris cette limite comme une règle dans `AGENTS.md` et tiens-toi à ce qui est permis.
 - Si la personne **ne sait pas** ce qui est permis, c'est une question qu'elle doit poser avant de te confier une tâche de fond. D'ici là : tu peux installer la fondation, expliquer, vérifier et signaler (vérifier des citations ou des liens n'est pas produire) ; tu ne produis aucun texte ni aucune analyse destinés à être remis.

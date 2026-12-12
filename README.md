@@ -2,7 +2,7 @@
 
 Un fichier à donner à votre IA pour encadrer son travail dans un projet de recherche : mémoire, thèse, essai, article, ou tout autre projet de longue durée.
 
-> Pour un mémoire ou une thèse à l'Université Laval, l'usage de l'IA se convient d'abord avec sa direction de recherche : [la FESP l'exige](https://www.fesp.ulaval.ca/memoires-et-theses/utilisation-responsable-de-lintelligence-artificielle-generative), et la [déclaration de l'avant-propos](https://www.fesp.ulaval.ca/system/files/public/memoires-theses/declaration_obligatoire_IA_generative.pdf) commence par « Avec l'accord de ma directrice ou de mon directeur de recherche ».
+> Ce fichier est une proposition faite dans un cours. Il n'est pas approuvé officiellement par l'Université Laval, et le suivre ne garantit pas qu'un usage de l'IA sera accepté : les règles officielles sont sur le [site de la FESP](https://www.fesp.ulaval.ca/memoires-et-theses/utilisation-responsable-de-lintelligence-artificielle-generative). Pour un mémoire ou une thèse, la FESP exige de convenir de l'usage de l'IA avec sa direction de recherche ; la [déclaration de l'avant-propos](https://www.fesp.ulaval.ca/system/files/public/memoires-theses/declaration_obligatoire_IA_generative.pdf) commence par « Avec l'accord de ma directrice ou de mon directeur de recherche ».
 
 Les IA dites « agentiques » lisent les fichiers d'un projet, en écrivent et exécutent du code. Elles sont déjà dans les ordinateurs des étudiantes et des étudiants. La question utile n'est plus de savoir si elles serviront en recherche, mais à quelles conditions.
 
@@ -186,4 +186,4 @@ Les corrections et les suggestions sont bienvenues, par un ticket (*issue*) ou u
 
 Pour citer : Cloutier, Adrien. 2026. *Mon écosystème agentique : un fichier pour encadrer le travail d'une IA dans un projet de recherche*. Université Laval, cours POL-6078.
 
-Diffusé sous licence [CC BY 4.0](LICENSE.md) : vous pouvez copier, adapter et redistribuer, en citant la source.
+Diffusé sous licence [CC BY 4.0](LICENSE.md) : vous pouvez copier, adapter et redistribuer, en citant la source. Le fichier est fourni tel quel, sans garantie ; chaque personne reste responsable de l'usage qu'elle en fait.
